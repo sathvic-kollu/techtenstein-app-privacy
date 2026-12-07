@@ -1,50 +1,226 @@
-# Privacy Policy — Control Center
+# Privacy Policy
 
-Effective date: October 29, 2026  
-Publisher: Techtenstein Apps  
-Android package: app.controlcenter.quicksettings.ios  
-Contact: [contact@techtenstein.com](mailto:contact@techtenstein.com)
+**Effective date:** 7 December 2026  
+**Last updated:** 7 December 2026
 
-## Information handled on your device
+This Privacy Policy describes how **Techtenstein**, the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **Control Center: Quick Panel**, handles information when you use the mobile application Control Center: Quick Panel (package app.controlcenter.quicksettings.ios, the "App"). On your device the App's name is shown as "Control Center".
 
-Control Center does not require an account. App preferences, panel settings, and selected shortcuts are stored on your device in the app's private storage.
+The App shows a movable floating panel, opened from an edge handle, with quick controls such as brightness, volume, rotation, flashlight, connectivity shortcuts, media controls, screenshots and screen recording. This policy explains what the App stores, which optional Android access it uses and why, and what third-party services receive.
 
-The app offers optional device controls and screen capture features. To show its floating control panel, it uses Android's “display over other apps” access after you enable it. Optional accessibility access performs the system action you select; the service is configured not to retrieve window content. Optional notification-listener access supports media controls. Android may make notification information available to services you enable; Control Center uses this access for media controls and does not save or send notification contents to the publisher. The app also uses Android system access for the device controls you choose to use, such as changing sound, display, connectivity, or rotation settings.
+## 1. Information We Collect
 
-When you start a screenshot or screen recording, Android presents its system consent prompt. The app saves screenshots and recordings on your device. Microphone audio is included only if you choose that recording option and grant microphone permission. The app does not send those captures or recordings to the publisher. If you share a file using Android's share controls, you choose the recipient and any receiving service.
+### 1.1 Your Settings Stay on Your Device
 
-Camera access is used for the flashlight control. The app does not use that access to take photos or record video.
+The App does **not** have accounts or sign-in. We run no server for the App. The App does not use Firebase, and it contains no analytics or crash-reporting tool of its own. We do not receive your panel settings, your screenshots or recordings, your notifications, or anything shown on your screen.
 
-## Advertising and consent
+The App saves the following in its private storage on your device:
 
-The app uses Google Mobile Ads and Google's User Messaging Platform (UMP). These services may collect and share information such as IP address, app and ad interactions, diagnostic information, and device or advertising identifiers for advertising, measurement, and fraud prevention. The information collected and whether ads are personalized depend on Google's services, the app's configuration, your region, and your consent choices.
+- **Panel settings:** whether the panel is turned on, the handle's position, size, opacity and colour, the chosen style (including Night style), vibration feedback, and which controls and shortcuts appear on the panel.
 
-UMP presents consent messages when required and provides privacy choices when available in your region. You can also use Android's settings to reset or limit the advertising ID. For more information, see Google's [Privacy Policy](https://policies.google.com/privacy), [Mobile Ads SDK data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure), and [UMP privacy guidance](https://developers.google.com/admob/android/privacy).
+- **Panel Studio layouts:** up to 12 named layouts you save, each with its name and panel settings.
 
-## Information sent to the publisher
+- **App shortcuts you pick:** to let you add app shortcuts, the App reads the list of apps on your device that have a launcher icon. It saves only the apps you choose. The list is used on your device and is not sent anywhere. The same applies to the music app you may pick for the panel's music control.
 
-Control Center does not require an app account. App preferences, screen captures, and recordings remain on your device unless you choose to share or export them. Google Mobile Ads and UMP process information as described above.
+- **Panel background:** if you choose a picture from your gallery as the panel background, the App keeps its own copy of that picture (optionally blurred) in its private storage. If you choose your current wallpaper as the background, the App reads it on your device to show it blurred behind the panel.
 
-## Purchases and verification
+- **Recording settings:** resolution, frame rate, bitrate, audio on or off and audio quality.
 
-When you buy or restore the optional one-time Remove Ads purchase, the app sends the store-issued purchase token or purchase ID, store name, app package, and product ID over HTTPS to our ControlCenter purchase-verification service hosted on Cloudflare. The service checks the purchase with Google Play or Samsung Galaxy Store to confirm the entitlement, acknowledge eligible purchases, and handle refunds or revocations. Payment details are handled by the store; our verifier does not receive your card information. A purchase identifier is a sensitive credential and should not be shared publicly.
+- **Remove Ads status:** a signed local record saying that Remove Ads is active (section 5). Google's consent tool also stores your ad consent choice on your device (section 7).
 
-Our verifier does not save raw purchase tokens or purchase IDs. It keeps a SHA-256 hash of the purchase credential, the store, app and product identifiers, entitlement status, and update time. Cloudflare processes network information, including your IP address, to deliver and protect the service. Our application code uses a secret-keyed hash of the address for rate limiting; it does not save the raw address or enable application request logs. Cloudflare may process service information under its own [Privacy Policy](https://www.cloudflare.com/privacypolicy/). Purchase information is used for app functionality, entitlement verification, and fraud prevention, not advertising.
+These settings are never uploaded and the App does not add them to ad requests.
 
-## Retention and deletion
+The App turns off Android cloud backup and device-to-device transfer for all of its data, so your settings, layouts and background picture are not copied to Google's backup or to a new phone.
 
-App preferences are removed when you clear the app's storage or uninstall it. Screenshots and recordings saved in device media storage may remain after uninstall; delete those files separately using your gallery or file manager. Google handles advertising information under its own retention and deletion practices.
+### 1.2 Screenshots and Screen Recordings
 
-Hashed purchase records are retained while the verification service operates to support restoration and prevent revoked purchases from being reactivated; they do not currently have an automatic expiry. Rate-limit hashes normally remain for less than about two minutes and are cleaned on subsequent verification requests; if traffic stops, they remain until the next request. A verified entitlement may be cached locally for up to 24 hours (normally six hours), after which another store verification is required. Contact us to request deletion of information handled by the publisher. We may need proof of the relevant purchase to locate its record; do not send passwords, payment-card details, or raw purchase tokens by email. Removing purchase-verification records may affect purchase restoration and does not cancel or refund a store transaction.
+Screenshots and recordings are made only when you start them, and they are saved only on your device. The App never uploads them, and we never receive them. See section 4 for where they are saved.
 
-## Your choices
+### 1.3 Information Collected Automatically by Google AdMob
 
-You can decline optional Android permissions in system settings. Features that need a declined permission will be unavailable. You can disable the floating panel, accessibility access, or notification access from Android settings. You can review available advertising privacy choices from the app's privacy choices entry when it is shown.
+The free version of the App shows ads from Google AdMob (section 6). When an ad is requested or shown, Google's software in the App may collect the following, for advertising, ad measurement (analytics), fraud prevention and its own operation:
 
-## Intended audience
+- **Device identifiers:** your device's resettable Advertising ID and Google's app set ID.
 
-Control Center is intended for adults aged 18 and older and is not directed to children. Advertising remains subject to applicable consent choices and store policies.
+- **Device information:** device model, operating system version, language and similar technical details.
 
-## Changes and contact
+- **IP address and approximate location:** a city- or region-level location may be derived from your IP address. The App has no location permission and never uses precise location.
 
-We may update this policy when app behavior or applicable requirements change. The effective date above will be updated when this page changes. For privacy questions, contact [contact@techtenstein.com](mailto:contact@techtenstein.com).
+- **Ad interactions and diagnostics:** ad impressions and clicks, and the advertising software's own crash logs and performance data.
+
+The App contains no other advertising network's software. Ads are never shown inside the floating panel. Where the consent form applies to you (section 7), no ad request is made until you answer it. Your answer decides whether ads are personalised; it does not stop Google from receiving the technical data above when an ad is requested. Buying Remove Ads stops all ad requests.
+
+### 1.4 Email
+
+If you write to us (for example with the App's Feedback option, which opens your own email app), we receive your email address and what you send, and use them only to answer you.
+
+## 2. Accessibility Service (Optional)
+
+**Prominent disclosure.** The App includes an Android Accessibility Service. It is **optional** and is turned on only by you, in Android's accessibility settings, after the App shows you an explanation of what it does.
+
+**What it is used for:** only to perform a system action when you tap a shortcut on the panel: **Back, Recents, open the notification shade, open Quick Settings, open the power menu, lock the screen, or take a screenshot** (where your Android version supports it). Android performs the action; the App only asks for it.
+
+**What it does not do:** the service is set up so that it **cannot retrieve window contents**, it does not ask Android for any accessibility events, and it does not read screen text, typed input, passwords or what you do in other apps. It does **not collect, store, use, share or sell any personal or sensitive data**, and nothing from it is sent to us, to advertisers or to anyone else.
+
+**Without it:** the floating panel and the other features still work. Only the system-action shortcuts above need it; if it is off, tapping one of them opens Android's accessibility settings instead.
+
+**How to turn it off:** open your device **Settings > Accessibility**, find **Control Center** (on some devices under "Installed apps" or "Downloaded apps") and switch it off. You can do this at any time; uninstalling the App also removes it.
+
+## 3. Notification Access (Optional, for Media Controls)
+
+To show music controls (play, pause, next, previous, and the current song's title and artist) on the panel, Android requires the App to be given **notification access**. This access is optional; the App explains it before opening Android's settings, and every other feature works without it.
+
+Android describes notification access broadly, because it could allow an app to read notifications. The App uses it **only to connect to the media session of the app that is playing audio**. The App's notification listener contains no code that reads, stores or sends your notifications or their contents. The title, artist and playback state of the current media are shown on the panel only; they are not saved and are not sent to us or to anyone else.
+
+You can turn this access off at any time in your device **Settings** (search for "Notification access" or "Device and app notifications") and switch off **Control Center**.
+
+## 4. Screen Capture and Microphone
+
+### 4.1 Screenshots
+
+When you tap the screenshot control, the App either asks Android to take its own system screenshot (when the Accessibility Service in section 2 is on and your Android version supports it), or uses Android's screen-capture feature. With screen capture, Android shows its own confirmation prompt every time, and a notification is shown while the single screenshot is taken. Screenshots taken by the App are saved as PNG files:
+
+- Android 10 and later: in your device's shared **Pictures/ControlCenter** folder, where your gallery app can see them.
+
+- Android 9 and earlier: in the App's own Pictures folder on your device.
+
+Screenshots taken through Android's system screenshot are saved by Android in its usual screenshot location.
+
+### 4.2 Screen Recordings and Microphone
+
+Recording starts only after you confirm Android's screen-capture prompt. A notification is shown for the whole recording so you can see it is running and stop it. Recordings are saved as MP4 videos:
+
+- Android 10 and later: in your device's shared **Movies/ControlCenter** folder. If saving there fails, the finished video is kept in the App's own Movies folder so it is not lost.
+
+- Android 9 and earlier: in the shared Movies/ControlCenter folder, which needs the storage permission on those versions.
+
+**Microphone:** the App asks for microphone permission only if you turn on "Record with Audio". It then records sound from the microphone, only while a recording is running, into that recording. The App does not record internal (system) audio and does not use the microphone at any other time. You can turn recording audio off in the App's recording settings, or revoke the microphone permission in your device settings.
+
+Screenshots and recordings are never uploaded by the App. If you share one, you do so yourself with another app.
+
+## 5. Purchases
+
+The App offers a single one-time purchase, "Remove Ads". It removes the ads. It does not unlock other features; device controls and saved layouts work without it. On Google Play it is processed by Google Play Billing. If you installed the App from another app store, that store's own in-app purchase service processes it instead, under that store's privacy policy. We never see or store your payment details.
+
+The App checks your purchase on your device only, with the store's own software; there is no purchase server of ours. It stores only a signed local record that Remove Ads is active (the product and when it was last checked), not your order number or payment details. That record is valid for at most one day; the App re-checks with the store when you open its main screen and when you tap **Restore purchase** on the Remove Ads screen.
+
+**Older versions:** versions of the App released before the current one checked a Remove Ads purchase or restore through a purchase-verification service we ran on Cloudflare. That service received the store-issued purchase token or ID, the store name, the app package and product ID, and (as for any connection) your IP address. It kept only a hash of the purchase credential with the store, product and entitlement status, used for restoring purchases and preventing fraud, never for advertising. The current version no longer uses it. To ask us to delete a record kept by that service, write to the address in section 15; do not send purchase tokens, passwords or card details by email.
+
+## 6. Third-Party Services
+
+Each service below processes data under its own privacy policy.
+
+- **Google AdMob** (Google LLC) serves the native and interstitial ads in the free version. [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+
+- **Google User Messaging Platform (UMP)** (Google LLC) checks whether consent is needed in your region, shows the consent form and stores your choice. [Google Privacy Policy](https://policies.google.com/privacy)
+
+- **Google Play Billing** (Google LLC, Google Play version) processes the Remove Ads purchase. [Google Privacy Policy](https://policies.google.com/privacy)
+
+## 7. Advertising and Your Consent
+
+The free version of the App is supported by advertising, shown only on the App's own screens and never in the floating panel or over other apps:
+
+- One native ad, marked as an ad, on the App's main settings screen and on the Gestures screen.
+
+- An interstitial (full-screen) ad may appear when you return to the main screen after finishing a settings change: never in the first minute of a session, only after at least 3 completed changes, at least 2 minutes apart, and at most 2 times per session.
+
+Ads are limited to content suitable for general audiences.
+
+When the App's main screen opens, it asks Google's User Messaging Platform whether consent is required in your region. Where it is, including the European Economic Area and the United Kingdom, you are shown a consent form. **No advertising request is made until the consent check (and, where required, the form) is complete**, and Google's advertising software is started only after your choice allows ads.
+
+If you refuse consent to personalised advertising, ads are either non-personalised (limited) or not shown at all, depending on your choices.
+
+Where your region requires it, you can change your choices at any time with **Ad privacy choices** in the main screen's menu or on the App's "Privacy and permissions" screen. This item appears only where consent applies to you. Opening the form clears the loaded native ad, and the App re-reads your choice as soon as you close it. You can also reset or delete your Advertising ID in your device settings.
+
+If Remove Ads is active, the App does not run the consent check, does not start Google's advertising software (it remains part of the App's code) and makes no advertising requests. If you buy or restore Remove Ads while the App is open, loaded ads are removed and no further ad requests are made.
+
+## 8. Permissions the App Requests
+
+Each special access below is optional unless marked as needed for the panel, and Android lets you turn each one off in your device settings.
+
+- **Display over other apps** (needed for the panel): shows the edge handle and the floating panel over the screen you are using.
+
+- **Accessibility Service** (optional): see section 2.
+
+- **Notification access** (optional): see section 3.
+
+- **Screen capture, microphone and storage**: see section 4. Storage write access is requested only on Android 9 and earlier, to save recordings. The read-storage permission is listed only for Android 12 and earlier; the App does not scan or upload your files.
+
+- **Modify system settings** (optional): changes screen brightness, screen timeout and auto-rotate when you use those controls.
+
+- **Do Not Disturb access** (optional): lets the panel switch Do Not Disturb or silent mode when you tap it.
+
+- **Camera (flashlight)**: the flashlight control turns the camera's flash LED on and off. The App never takes photos or videos with the camera and never shows a camera preview.
+
+- **Wi-Fi, Bluetooth and network state**: show whether Wi-Fi and Bluetooth are on and switch them where your Android version allows it. On newer Android versions the App opens Android's own panel or settings instead. The App does not scan for or connect to devices or networks, and it does not read device or network names. Location, airplane mode and similar shortcuts open Android's own settings; the App has no location permission.
+
+- **Notifications** (Android 13 and later, optional): shows the ongoing notification that keeps the panel running and lets you stop it, and the screenshot and recording notifications.
+
+- **Foreground services**: keep the floating handle available while you have it turned on, and run screenshots and recordings, each with a visible notification.
+
+- **Run at startup**: if you had the panel turned on, the App starts it again after your device restarts.
+
+- **Vibration**: short haptic feedback when you tap the handle, if you turn it on.
+
+- **Internet**: used only for ads, the consent form and the store purchase. The panel's controls work without an internet connection.
+
+- **Advertising ID** and **Android ad attribution and topics (Privacy Sandbox)**: added by the Google Mobile Ads software and used as described in sections 1.3 and 7. They follow your consent and your device's settings.
+
+- **Store billing**: used for the Remove Ads purchase (section 5).
+
+The App's manifest also lists sync-settings permissions that the current version does not use. The App does not request contacts, calendar, phone, SMS, location or account permissions.
+
+## 9. Children
+
+The App is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe a child has sent us personal information, contact us and we will delete it.
+
+## 10. Your Rights and Choices
+
+### 10.1 Deleting Your Data
+
+- **Everything the App keeps privately:** clear the App's storage in your device settings (Settings > Apps > Control Center > Storage > Clear storage), or uninstall the App. This removes your panel settings, Panel Studio layouts, chosen shortcuts, background picture copy, recording settings, the local Remove Ads record and anything in the App's own folders. Your purchase stays with the store and is restored when you reinstall and use the same store account.
+
+- **A saved layout:** delete it in Panel Studio.
+
+- **Screenshots and recordings in Pictures/ControlCenter or Movies/ControlCenter:** these are your files in your device's shared storage. Delete them in your gallery or file manager; they are not removed when you uninstall the App.
+
+- **Special access:** turn off the Accessibility Service, notification access, microphone and other access in your device settings at any time.
+
+- **Emails you sent us:** write to us and we will delete them.
+
+We hold none of your settings, captures or notifications, so there is nothing on our side to delete for those.
+
+### 10.2 Advertising Choices
+
+Use **Ad privacy choices** (where offered, section 7), reset or delete your Advertising ID in your device settings, or buy Remove Ads, which stops all advertising requests.
+
+### 10.3 Regional Rights
+
+- **European Economic Area, United Kingdom and similar laws:** you have rights of access, rectification, erasure, restriction, portability and objection for personal data we hold, and you may complain to your local data protection authority. The legal basis for ads is your consent where the law requires it.
+
+- **California and other US states:** we do not sell your personal information for money. Where personalised ads count as "sharing" for cross-context behavioural advertising, you can limit this with the choices in section 10.2.
+
+- **India (Digital Personal Data Protection Act, 2023):** you have the right to access, correct and erase personal data we hold, to withdraw consent, and to seek grievance redress. Send grievances to the contact in section 15.
+
+Because we hold none of your settings or captures, most requests concern only the advertising and store data processed by Google (section 6), or emails you sent us. Write to us and we will answer, or direct you to the right controller.
+
+## 11. Data Retention
+
+Your settings, layouts and background picture stay on your device until you clear the App's storage or remove the App. Screenshots and recordings stay in your device storage until you delete them. Media titles from notification access are not kept. Emails you send to us are kept only as long as needed to answer them. Google keeps data under its own policies, linked in section 6.
+
+## 12. Security
+
+The App keeps its settings in its private storage, which other apps on your device cannot read; the Remove Ads record is signed with a key held in Android's secure key store. Screenshots and recordings saved to shared Pictures or Movies folders can be seen by your gallery and by apps you allow to read your photos and videos. Protect your device with a screen lock. Traffic from the advertising, consent and billing services uses encrypted connections (HTTPS). No method of electronic storage is completely secure, and we cannot guarantee absolute security.
+
+## 13. International Transfers
+
+We do not receive your settings or captures. Google may process the advertising and purchase data described above in countries other than yours, including the United States, under its own safeguards.
+
+## 14. Changes to This Policy
+
+We may update this Privacy Policy. Changes are posted on this page with a revised "Last updated" date.
+
+## 15. Contact Us
+
+TechTenStein Services Private Limited (Techtenstein)  
+Email: [contact@techtenstein.com](mailto:contact@techtenstein.com)  
+Website: [techtenstein.com](https://techtenstein.com)
