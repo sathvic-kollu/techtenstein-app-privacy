@@ -41,8 +41,6 @@ The app shows banner, native, interstitial and app-open ads through Google AdMob
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - Pangle (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
-- AppLovin — [privacy policy](https://www.applovin.com/privacy/)
-- Mintegral — [privacy policy](https://www.mintegral.com/en/privacy)
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
 
@@ -60,7 +58,7 @@ If you use Contact Us, your email app opens a message to contact@techtenstein.co
 
 ## Sharing and selling
 
-Techtenstein does not sell your personal information and does not share your media. Data reaches third parties only as described above (ad partners, Google Cast, the app stores, and the websites you open). We may disclose information if required by law.
+Techtenstein does not sell your personal information for money and does not share your media. Where personalised ads count as "sharing" for cross-context behavioural (targeted) advertising under US state privacy laws, you can limit this in the app under Settings > Privacy choices (shown where it applies) or by resetting or deleting your advertising ID in Android Settings. Data reaches third parties only as described above (ad partners, Google Cast, the app stores, and the websites you open). We may disclose information if required by law.
 
 ## Your rights
 
