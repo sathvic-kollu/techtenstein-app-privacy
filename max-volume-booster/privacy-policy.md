@@ -21,6 +21,8 @@ This policy explains what information the Max Volume Booster & Equalizer app ("t
 
 The volume booster, bass booster and equalizer use Android's audio effects on your device. To play music from your device in the app, the app asks for permission to read your audio files (READ_MEDIA_AUDIO, or storage access on older Android versions); the files are read on your device only. A notification and foreground service keep the effects or playback running. The app does not use the microphone.
 
+In the drum pad you can record a beat and tap Save. The app then saves the recording, which is a list of the pads you tapped and their timing (not microphone audio), as a file in the Documents/drumset folder of your device's shared storage. It is not sent anywhere.
+
 Your presets, settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
 
 ## Advertising and consent
@@ -59,7 +61,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > Volume Booster Bass Booster > Storage > Clear storage) or uninstalling the app removes everything the app stored on your device.
+Clearing the app's storage in Android Settings (Apps > Volume Booster Bass Booster > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Drum recordings you saved are in the Documents/drumset folder of your device's shared storage. They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your Files app).
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

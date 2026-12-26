@@ -11,18 +11,20 @@ This policy explains what information the TagScan: Hidden Tracker Finder app ("t
 ## Summary
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server of its own for the app (Google Firebase services are described below).
-- Bluetooth scanning happens on your device. Location is used only if you turn on Enhanced protection, while the app is in use, and stays on your device.
+- Bluetooth scanning happens on your device. Location is used only if you turn on Enhanced protection, while the app is in use, and stays on your device unless you export and share a report yourself.
 - The app never gives your device location to ad partners.
 - Ads: the app shows ads from Google AdMob and the five mediation partners listed below, subject to your consent choices.
 - The app uses Firebase Crashlytics, Google Analytics for Firebase and Firebase Remote Config (details below).
 
 ## Bluetooth, location and NFC
 
-Scanning for nearby Bluetooth trackers happens on your device; a notification and foreground service are shown while a scan runs. If you turn on Enhanced protection, the app uses your device's location while the app is in use to record where a tracker was seen, so it can tell whether a tracker is following you. That location trail is stored only on your device and is not sent to us or to anyone else. You can turn Enhanced protection off at any time.
+Scanning for nearby Bluetooth trackers happens on your device; a notification and foreground service are shown while a scan runs. If you turn on Enhanced protection, the app uses your device's location while the app is in use to record where a tracker was seen, so it can tell whether a tracker is following you. That location trail is kept only on your device and is not sent to us or to anyone else, unless you export and share a report yourself (see below). You can turn Enhanced protection off at any time.
+
+If you choose to export a report for a tracker, the app creates a PDF and a CSV file in its temporary storage. The report can include the times and the locations (latitude and longitude) where the tracker was seen. The app then opens Android's share screen, and the report goes only where you choose to send it.
 
 If you tap a found tag with your phone, the app reads the public link stored on the tag and can open it in your browser. It does not store or send it.
 
-Notifications (alerts) are generated on your device; the app uses no push service. Scan history, settings, any location trail and whether you bought Remove Ads stay on your device until you clear them with Settings > Clear my data.
+Notifications (alerts) are generated on your device; the app uses no push service. The scan history and any location trail are kept only in the app's memory while it runs; they are not saved to storage and are gone once the app is closed and scanning stops. Your settings and whether you bought Remove Ads are stored in the app's private storage until you clear them with Settings > Clear my data. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account; the scan history and location trail are not part of that backup.
 
 ## Advertising and consent
 
@@ -46,7 +48,7 @@ The app uses these Google Firebase services:
 - Google Analytics for Firebase: app usage events (such as screens opened), an app instance ID, device model, OS version and approximate (IP-derived) region.
 - Firebase Remote Config: downloads feature configuration.
 
-They do not receive your scan results or location trail. Settings > Clear my data also resets the analytics and crash-report identifiers.
+They do not receive your scan results or location trail.
 
 Firebase is provided by Google; see [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
 
@@ -68,7 +70,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Settings > Clear my data erases the scan history, settings and location trail on your device; uninstalling the app also removes them. Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
+Settings > Clear my data erases the settings the app has saved on your device. It does not reset the analytics or crash-report identifiers. The scan history and location trail are never saved to storage; they are kept only in memory and are gone once the app is closed and scanning stops. Clearing the app's storage in Android Settings or uninstalling the app removes everything the app keeps on your device, including any report files it created for sharing; copies you have shared are kept wherever you sent them. Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

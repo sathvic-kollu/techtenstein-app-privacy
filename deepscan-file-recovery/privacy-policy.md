@@ -14,7 +14,7 @@ The app is also listed in some regions and languages as "Deepscan: Hidden Photo 
 ## Summary
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
-- Scanning happens on your device: the app never uploads, copies or sends the files it scans.
+- Scanning happens on your device: the app never uploads or sends the files it scans; it copies a file only when you choose to restore it.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the five mediation partners listed below, subject to your consent choices.
 - No analytics or crash-reporting service is built into the app.

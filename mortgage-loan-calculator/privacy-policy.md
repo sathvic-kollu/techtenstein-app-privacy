@@ -21,7 +21,7 @@ The app is also listed in some regions and languages as "Mortgage & Loan Calcula
 
 ## Calculators and your financial records
 
-The calculators work on your device. Income and expense records you enter are kept in the app's private database on your device. If you export a report, the PDF file is saved in the Download/ExpenseReports folder on your device (on Android 9 and older, in the app's own folder) and is shared only if you share it. The optional app lock uses your device's own screen lock (pattern, PIN or password); the app never sees your PIN or password.
+The calculators work on your device. Income and expense records you enter are kept in the app's private database on your device. If you export a report, the PDF or Excel file is saved in the Download/ExpenseReports folder on your device (on Android 9 and older, in the app's own folder) and is shared only if you share it. The optional app lock uses your device's own screen lock (pattern, PIN or password); the app never sees your PIN or password.
 
 The currency converter downloads current exchange rates from the European Central Bank (ecb.europa.eu), which receives your IP address as with any web request. No financial data you enter is sent.
 
@@ -72,7 +72,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > FinCalc Pro > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. PDF reports you exported on Android 10 or later are saved in the Download/ExpenseReports folder of your device's shared storage. They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your Files or Downloads app). On older Android versions reports are kept in the app's own folder and are removed with the app. Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
+Clearing the app's storage in Android Settings (Apps > FinCalc Pro > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. PDF and Excel reports you exported on Android 10 or later are saved in the Download/ExpenseReports folder of your device's shared storage. They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your Files or Downloads app). On older Android versions reports are kept in the app's own folder and are removed with the app. Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

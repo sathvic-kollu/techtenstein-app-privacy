@@ -19,7 +19,7 @@ This policy explains what information the Wireless Printer & PDF Scanner app ("t
 
 ## Printing, scanning and web pages
 
-You choose the files, photos or documents to print or scan. The app processes them on your device and sends a print job only to the printer you select, through Android's printing system over your Wi-Fi network or Bluetooth. Wi-Fi and Bluetooth access is used only to find and connect to printers. Images you capture or pick for scanning are read on your device, and scans are saved where you choose.
+You choose the files, photos or documents to print or scan. The app processes them on your device and sends a print job only to the printer you select, through Android's printing system over your Wi-Fi network or Bluetooth. Wi-Fi and Bluetooth access is used only to find and connect to printers. Images you capture or pick for scanning are read on your device and opened for printing; the app does not save them to your gallery (you can use Save as PDF in Android's print screen to keep a copy).
 
 If you open a web page or web service (for example webmail) in the app to print it, the page is loaded directly from that website, which receives the usual web request data (such as your IP address) and anything you sign in with, under its own policy. The app does not send your browsing to Techtenstein.
 
