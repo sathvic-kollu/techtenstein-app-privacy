@@ -19,13 +19,13 @@ This policy explains what information the Fake Call & Screen Privacy app ("the a
 
 ## Fake calls, screen privacy and permissions
 
-- Contacts (optional): if you pick a caller from your contacts for a fake call, the app reads that contact's name and photo on your device. Your contact list is not uploaded or shared.
+- Contacts (optional): if you pick a caller from your contacts for a fake call, the app reads that contact's name, phone number and photo on your device and keeps them in the app's private storage for the fake call screen. Your contact list is not uploaded or shared.
 - Display over other apps: needed to draw the privacy screen or mask over the screen you are using, and the fake call screen.
 - Photos (optional): pictures you choose (for example for a fake caller or a cover screen) are read on your device only.
 - Notifications and foreground services: show a notification while a fake call or the privacy screen is running.
 - Do Not Disturb access (optional): used only where you turn on a feature that needs it.
 
-Your fake callers, schedules and settings, and whether you bought Remove Ads, are stored in the app's private storage on your device. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
+Your fake callers (including a picked contact's name, phone number and photo), schedules and settings, and whether you bought Remove Ads, are stored in the app's private storage on your device. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
 
 ## Advertising and consent
 

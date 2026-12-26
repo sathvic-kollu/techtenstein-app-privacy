@@ -19,7 +19,7 @@ This policy explains what information the Video Compressor & Photo Size app ("th
 
 ## Your videos and photos
 
-You choose videos and photos with the Android photo picker; the app receives only the items you pick. Compression runs on your device, with a notification while it is in progress, and the results are saved on your device. A file leaves your device only if you share it yourself.
+You choose videos and photos with the Android photo picker; the app receives only the items you pick. Compression runs on your device, with a notification while it is in progress, and the results are saved on your device, in your shared Movies (videos) or Pictures (photos) folder. A file leaves your device only if you share it yourself.
 
 Your settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
 
@@ -59,7 +59,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > Video Compressor > Storage > Clear storage) or uninstalling the app removes everything the app stored on your device.
+Clearing the app's storage in Android Settings (Apps > Video Compressor > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Compressed videos are saved to the Movies/Video Compressor folder and compressed photos to the Pictures folder in your device's shared storage. These files stay after you clear storage or uninstall the app, until you delete them yourself (for example in your gallery or Files app).
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

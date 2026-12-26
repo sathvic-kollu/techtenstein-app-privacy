@@ -21,7 +21,7 @@ The app is also listed in some regions and languages as "Pencil Sketch: Photo to
 
 ## Photos, camera and notifications
 
-You choose photos from your gallery, or take one with the camera (optional). Sketch effects run on your device, and finished artwork is saved to your gallery only when you save it. The app reads or writes only the images you pick or save.
+You choose photos from your gallery, or take one with the camera (optional). Sketch effects run on your device, and finished artwork is saved to your gallery (the Pictures/PencilSketch folder) only when you save it. The app reads or writes only the images you pick or save.
 
 On Android 13 and later the app may ask for notification permission for optional daily reminders, which are scheduled on your device.
 
@@ -71,7 +71,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > Pencil Sketch Photo Effects > Storage > Clear storage) or uninstalling the app removes everything the app stored on your device. Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
+Clearing the app's storage in Android Settings (Apps > Pencil Sketch Photo Effects > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Artwork you saved is in the Pictures/PencilSketch folder in your device's shared storage. It stays after you clear storage or uninstall the app, until you delete it yourself (for example in your gallery or Files app). Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

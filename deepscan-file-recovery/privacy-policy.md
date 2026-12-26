@@ -61,7 +61,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > DeepScan File Recovery > Storage > Clear storage) or uninstalling the app removes everything the app stored on your device.
+Clearing the app's storage in Android Settings (Apps > DeepScan File Recovery > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Files you restored are copied to a folder inside the Pictures folder of your device's shared storage (with Images, Videos, Audios and Others subfolders). They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your gallery or Files app).
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

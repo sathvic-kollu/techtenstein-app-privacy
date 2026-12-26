@@ -19,7 +19,7 @@ This policy explains what information the NutriScan: AI Calorie Counter app ("th
 
 ## Account, food log and cloud backup
 
-You sign in with an account to start using NutriScan. When you sign in (Google, Apple or email via Firebase Authentication), we store your email, display name and photo. If you later sign out, you can keep using the app on your device without an account; features that need an account, such as cloud backup and the social features, stay off until you sign in again. Your food history, weight, water, mood, progress photos, streaks and profile are stored on your device. Premium users can back up their food history to Cloud Firestore and Firebase Storage, private to their account.
+You sign in with an account to start using NutriScan. When you sign in (Google, Apple or email via Firebase Authentication), we store your email, display name and photo. If you later sign out, you can keep using the app on your device without an account; features that need an account, such as cloud backup and the social features, stay off until you sign in again. Your food history, weight, water, mood, progress photos, streaks and profile are stored on your device. The app also creates its own device ID (a number made from the time it was created, not taken from your device's hardware or advertising ID) and stores it on your device. Premium users can back up their food history to Cloud Firestore and Firebase Storage, private to their account; the backup also contains your account ID, email, display name and this device ID.
 
 Social features (referrals, friends, leaderboard) share your display name, photo and scan count with other users, never your meals.
 
@@ -73,7 +73,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Settings > Clear All Data erases the data on your device. Settings > Delete Account permanently deletes your account, cloud backup, uploaded images and social records. You can also email us to ask for deletion of your account and its data.
+Settings > Clear All Data erases the data on your device, except this device ID and your reward coin balance, which are kept until you uninstall the app or clear its storage in Android Settings. Settings > Delete Account permanently deletes your account, cloud backup, uploaded images and social records. You can also email us to ask for deletion of your account and its data.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 
