@@ -1,9 +1,9 @@
 # Privacy Policy
 
-**Effective date:** 7 December 2026  
-**Last updated:** 7 December 2026
+**Effective date:** 26 December 2026  
+**Last updated:** 26 December 2026
 
-This Privacy Policy describes how **Techtenstein**, the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **Control Center: Quick Panel**, handles information when you use the mobile application Control Center: Quick Panel (package app.controlcenter.quicksettings.ios, the "App"). On your device the App's name is shown as "Control Center".
+This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **Control Center: Quick Panel**, handles information when you use the mobile application Control Center: Quick Panel (package app.controlcenter.quicksettings.ios, the "App"). On your device the App's name is shown as "Control Center".
 
 The App shows a movable floating panel, opened from an edge handle, with quick controls such as brightness, volume, rotation, flashlight, connectivity shortcuts, media controls, screenshots and screen recording. This policy explains what the App stores, which optional Android access it uses and why, and what third-party services receive.
 
@@ -35,9 +35,9 @@ The App turns off Android cloud backup and device-to-device transfer for all of 
 
 Screenshots and recordings are made only when you start them, and they are saved only on your device. The App never uploads them, and we never receive them. See section 4 for where they are saved.
 
-### 1.3 Information Collected Automatically by Google AdMob
+### 1.3 Information Collected Automatically by Google AdMob and Its Mediation Partners
 
-The free version of the App shows ads from Google AdMob (section 6). When an ad is requested or shown, Google's software in the App may collect the following, for advertising, ad measurement (analytics), fraud prevention and its own operation:
+The free version of the App shows ads from Google AdMob, which may fill them through the mediation partners listed in section 6 (Meta Audience Network, InMobi, Liftoff Monetize, Pangle and Unity Ads). When an ad is requested or shown, the advertising software of Google and of these partners in the App may collect the following, for advertising, ad measurement (analytics), fraud prevention and its own operation:
 
 - **Device identifiers:** your device's resettable Advertising ID and Google's app set ID.
 
@@ -47,7 +47,7 @@ The free version of the App shows ads from Google AdMob (section 6). When an ad 
 
 - **Ad interactions and diagnostics:** ad impressions and clicks, and the advertising software's own crash logs and performance data.
 
-The App contains no other advertising network's software. Ads are never shown inside the floating panel. Where the consent form applies to you (section 7), no ad request is made until you answer it. Your answer decides whether ads are personalised; it does not stop Google from receiving the technical data above when an ad is requested. Buying Remove Ads stops all ad requests.
+The App contains no advertising software other than Google AdMob and the five mediation partners in section 6. Ads are never shown inside the floating panel. Where the consent form applies to you (section 7), no ad request is made until you answer it. Your answer decides whether ads are personalised; it does not stop Google and the partner that serves an ad from receiving the technical data above when an ad is requested. Buying Remove Ads stops all ad requests.
 
 ### 1.4 Email
 
@@ -99,7 +99,7 @@ Screenshots and recordings are never uploaded by the App. If you share one, you 
 
 ## 5. Purchases
 
-The App offers a single one-time purchase, "Remove Ads". It removes the ads. It does not unlock other features; device controls and saved layouts work without it. On Google Play it is processed by Google Play Billing. If you installed the App from another app store, that store's own in-app purchase service processes it instead, under that store's privacy policy. We never see or store your payment details.
+The App offers a single one-time purchase, "Remove Ads". It removes the ads. It does not unlock other features; device controls and saved layouts work without it. On Google Play it is processed by Google Play Billing; on Samsung Galaxy Store it is processed by Samsung In-App Purchase, under Samsung's privacy policy. We never see or store your payment details.
 
 The App checks your purchase on your device only, with the store's own software; there is no purchase server of ours. It stores only a signed local record that Remove Ads is active (the product and when it was last checked), not your order number or payment details. That record is valid for at most one day; the App re-checks with the store when you open its main screen and when you tap **Restore purchase** on the Remove Ads screen.
 
@@ -109,11 +109,27 @@ The App checks your purchase on your device only, with the store's own software;
 
 Each service below processes data under its own privacy policy.
 
-- **Google AdMob** (Google LLC) serves the native and interstitial ads in the free version. [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+- **Google AdMob** (Google LLC) serves the native, interstitial and rewarded ads in the free version. [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
 
 - **Google User Messaging Platform (UMP)** (Google LLC) checks whether consent is needed in your region, shows the consent form and stores your choice. [Google Privacy Policy](https://policies.google.com/privacy)
 
+- **AdMob mediation partners**, which may fill ads requested through AdMob and receive the data described in section 1.3:
+
+- **Meta Audience Network** (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
+
+- **InMobi** — [privacy policy](https://www.inmobi.com/privacy-policy)
+
+- **Liftoff Monetize (Vungle)** — [privacy policy](https://liftoff.io/privacy-policy/)
+
+- **Pangle** (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
+
+- **Unity Ads** (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
+
 - **Google Play Billing** (Google LLC, Google Play version) processes the Remove Ads purchase. [Google Privacy Policy](https://policies.google.com/privacy)
+
+- **Samsung In-App Purchase** (Samsung Electronics, Galaxy Store version) processes the Remove Ads purchase. [Samsung Privacy Policy](https://www.samsung.com/global/privacy/)
+
+- **GitHub Pages** (GitHub, Inc.): to find out whether an update is required, the App downloads a small version file from sathvic-kollu.github.io. GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 ## 7. Advertising and Your Consent
 
@@ -123,6 +139,8 @@ The free version of the App is supported by advertising, shown only on the App's
 
 - An interstitial (full-screen) ad may appear when you return to the main screen after finishing a settings change: never in the first minute of a session, only after at least 3 completed changes, at least 2 minutes apart, and at most 2 times per session.
 
+- An optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for 2 ad-free hours. It is never shown automatically.
+
 Ads are limited to content suitable for general audiences.
 
 When the App's main screen opens, it asks Google's User Messaging Platform whether consent is required in your region. Where it is, including the European Economic Area and the United Kingdom, you are shown a consent form. **No advertising request is made until the consent check (and, where required, the form) is complete**, and Google's advertising software is started only after your choice allows ads.
@@ -130,6 +148,8 @@ When the App's main screen opens, it asks Google's User Messaging Platform wheth
 If you refuse consent to personalised advertising, ads are either non-personalised (limited) or not shown at all, depending on your choices.
 
 Where your region requires it, you can change your choices at any time with **Ad privacy choices** in the main screen's menu or on the App's "Privacy and permissions" screen. This item appears only where consent applies to you. Opening the form clears the loaded native ad, and the App re-reads your choice as soon as you close it. You can also reset or delete your Advertising ID in your device settings.
+
+The consent tool also records US state privacy choices; the App passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize).
 
 If Remove Ads is active, the App does not run the consent check, does not start Google's advertising software (it remains part of the App's code) and makes no advertising requests. If you buy or restore Remove Ads while the App is open, loaded ads are removed and no further ad requests are made.
 
@@ -161,7 +181,7 @@ Each special access below is optional unless marked as needed for the panel, and
 
 - **Vibration**: short haptic feedback when you tap the handle, if you turn it on.
 
-- **Internet**: used only for ads, the consent form and the store purchase. The panel's controls work without an internet connection.
+- **Internet**: used only for ads, the consent form, the store purchase and the update check (section 6). The panel's controls work without an internet connection.
 
 - **Advertising ID** and **Android ad attribution and topics (Privacy Sandbox)**: added by the Google Mobile Ads software and used as described in sections 1.3 and 7. They follow your consent and your device's settings.
 
@@ -201,11 +221,11 @@ Use **Ad privacy choices** (where offered, section 7), reset or delete your Adve
 
 - **India (Digital Personal Data Protection Act, 2023):** you have the right to access, correct and erase personal data we hold, to withdraw consent, and to seek grievance redress. Send grievances to the contact in section 15.
 
-Because we hold none of your settings or captures, most requests concern only the advertising and store data processed by Google (section 6), or emails you sent us. Write to us and we will answer, or direct you to the right controller.
+Because we hold none of your settings or captures, most requests concern only the advertising and store data processed by Google, the ad partners or Samsung (section 6), or emails you sent us. Write to us and we will answer, or direct you to the right controller.
 
 ## 11. Data Retention
 
-Your settings, layouts and background picture stay on your device until you clear the App's storage or remove the App. Screenshots and recordings stay in your device storage until you delete them. Media titles from notification access are not kept. Emails you send to us are kept only as long as needed to answer them. Google keeps data under its own policies, linked in section 6.
+Your settings, layouts and background picture stay on your device until you clear the App's storage or remove the App. Screenshots and recordings stay in your device storage until you delete them. Media titles from notification access are not kept. Emails you send to us are kept only as long as needed to answer them. Google, the ad partners and Samsung keep data under their own policies, linked in section 6.
 
 ## 12. Security
 
@@ -213,7 +233,7 @@ The App keeps its settings in its private storage, which other apps on your devi
 
 ## 13. International Transfers
 
-We do not receive your settings or captures. Google may process the advertising and purchase data described above in countries other than yours, including the United States, under its own safeguards.
+We do not receive your settings or captures. Google, the ad partners and Samsung may process the advertising and purchase data described above in countries other than yours, including the United States, under their own safeguards.
 
 ## 14. Changes to This Policy
 
