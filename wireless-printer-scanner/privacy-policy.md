@@ -57,7 +57,7 @@ If you use Contact us (which opens your email app) or email us at contact@techte
 
 ## Sharing and selling
 
-Techtenstein does not sell your personal information. Data reaches third parties only as described above (Google and the ad partners, the app stores and the services named in this policy). We may disclose information if required by law.
+Techtenstein does not sell your personal information for money. Where personalised ads count as "sharing" for cross-context behavioural advertising (also called targeted advertising) under US state privacy laws, you can limit this with the choices in "Advertising and consent" above. Data reaches third parties only as described above (Google and the ad partners, the app stores and the services named in this policy). We may disclose information if required by law.
 
 ## Your rights and deleting your data
 

@@ -109,7 +109,7 @@ The App checks your purchase on your device only, with the store's own software;
 
 Each service below processes data under its own privacy policy.
 
-- **Google AdMob** (Google LLC) serves the native, interstitial and rewarded ads in the free version. [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+- **Google AdMob** (Google LLC) serves the native and interstitial ads in the free version, and the rewarded ad in versions that offer it (section 7). [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
 
 - **Google User Messaging Platform (UMP)** (Google LLC) checks whether consent is needed in your region, shows the consent form and stores your choice. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -139,7 +139,7 @@ The free version of the App is supported by advertising, shown only on the App's
 
 - An interstitial (full-screen) ad may appear when you return to the main screen after finishing a settings change: never in the first minute of a session, only after at least 3 completed changes, at least 2 minutes apart, and at most 2 times per session.
 
-- An optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for 2 ad-free hours. It is never shown automatically.
+- In versions that offer it, an optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for 2 ad-free hours. It is never shown automatically. Older versions show no rewarded ads.
 
 Ads are limited to content suitable for general audiences.
 

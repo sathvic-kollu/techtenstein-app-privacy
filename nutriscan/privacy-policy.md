@@ -10,7 +10,7 @@ This policy explains what information the NutriScan: AI Calorie Counter app ("th
 
 ## Summary
 
-- Account: you sign in with Google, Apple or email (Firebase Authentication). We store your email, display name and photo for your account.
+- Account: you sign in with Google, Apple or email (Firebase Authentication) to start using the app. We store your email, display name and photo for your account.
 - Your food log stays on your device unless you use the optional cloud backup.
 - AI features send the data they need to our AI service on Cloudflare only after you agree, and you can turn this off.
 - No location: the app does not request location permission.
@@ -19,13 +19,13 @@ This policy explains what information the NutriScan: AI Calorie Counter app ("th
 
 ## Account, food log and cloud backup
 
-You need an account to use NutriScan. When you sign in (Google, Apple or email via Firebase Authentication), we store your email, display name and photo. Your food history, weight, water, mood, progress photos, streaks and profile are stored on your device. Premium users can back up their food history to Cloud Firestore and Firebase Storage, private to their account.
+You sign in with an account to start using NutriScan. When you sign in (Google, Apple or email via Firebase Authentication), we store your email, display name and photo. If you later sign out, you can keep using the app on your device without an account; features that need an account, such as cloud backup and the social features, stay off until you sign in again. Your food history, weight, water, mood, progress photos, streaks and profile are stored on your device. Premium users can back up their food history to Cloud Firestore and Firebase Storage, private to their account.
 
 Social features (referrals, friends, leaderboard) share your display name, photo and scan count with other users, never your meals.
 
 ## AI features
 
-AI features (meal photo and text scans, menu and fridge scans, the health coach, meal plans and insights) send data only after you agree in the AI data-sharing prompt; you can turn this off in Settings. They send what the feature needs: the photos you choose (downsized), your meal descriptions and coach messages, and a summary of your food log, goals and dietary restrictions. This goes over an encrypted connection to our AI proxy on Cloudflare Workers, and the answer is produced by Cloudflare Workers AI ([Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)). Each request is linked to your account (or an anonymous app ID if no account is signed in) so we can check it and limit usage; the AI model does not receive your name, email or account ID. Our backend does not store the photo or text; it keeps only a daily usage counter, deleted after the UTC day ends. AI results are estimates, not medical advice.
+AI features (meal photo and text scans, menu and fridge scans, the health coach, meal plans and insights) send data only after you agree in the AI data-sharing prompt; you can turn this off in Settings. They send what the feature needs: the photos you choose (downsized), your meal descriptions and coach messages, and a summary of your food log, goals and dietary restrictions. This goes over an encrypted connection to our AI proxy on Cloudflare Workers, and the answer is produced by Cloudflare Workers AI ([Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)). Each request carries your account's Firebase user ID so we can check it and limit usage. If you are signed out, the app instead creates an anonymous Firebase Authentication user ID (no name, email or photo) and uses it only for these AI requests; the AI model does not receive your name, email or account ID. Our backend does not store the photo or text; it keeps only a daily usage counter, deleted after the UTC day ends. AI results are estimates, not medical advice.
 
 ## Camera, barcodes, voice and Health Connect
 
@@ -57,7 +57,7 @@ Firebase is provided by Google; see [Privacy and Security in Firebase](https://f
 
 ## Purchases
 
-Premium is a subscription (monthly or annual). On Google Play it is processed by Google Play Billing; on Galaxy Store by Samsung In-App Purchase. Techtenstein does not receive your card or payment details; the app checks with the store whether your subscription is active. You can cancel at any time in the store's subscription settings. Google ([privacy policy](https://policies.google.com/privacy)) and Samsung ([privacy policy](https://www.samsung.com/global/privacy/)) process purchase data under their own policies.
+Premium is a subscription (monthly or annual). On Google Play it is processed by Google Play Billing; on Galaxy Store by Samsung In-App Purchase. Techtenstein does not receive your card or payment details; the app checks with the store on your device whether your subscription is active, and the current version sends no purchase data to our servers. Older versions sent the store's purchase token to a Firebase Cloud Function of ours (validateSubscription), which checked it with the store and saved the premium status (active, product, expiry, store and check time) in your account record; Settings > Delete Account removes that record. You can cancel at any time in the store's subscription settings. Google ([privacy policy](https://policies.google.com/privacy)) and Samsung ([privacy policy](https://www.samsung.com/global/privacy/)) process purchase data under their own policies.
 
 ## Updates and Google Play features
 
@@ -69,7 +69,7 @@ If you use the in-app feedback option or email us at contact@techtenstein.com, w
 
 ## Sharing and selling
 
-Techtenstein does not sell your personal information. Data reaches third parties only as described above (Google Firebase, Cloudflare, Open Food Facts, Google and the ad partners, the app stores, and Health Connect if you turn it on). Other users see only what the social features show. We may disclose information if required by law.
+Techtenstein does not sell your personal information for money. Where personalised ads count as "sharing" for cross-context behavioural advertising (also called targeted advertising) under US state privacy laws, you can limit this with the choices in "Advertising and consent" above. Data reaches third parties only as described above (Google Firebase, Cloudflare, Open Food Facts, Google and the ad partners, the app stores, and Health Connect if you turn it on). Other users see only what the social features show. We may disclose information if required by law.
 
 ## Your rights and deleting your data
 
