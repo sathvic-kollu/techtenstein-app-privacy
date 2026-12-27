@@ -1,6 +1,6 @@
 # Privacy Policy — Deepscan File & Photo Recovery
 
-Effective date: December 26, 2026  
+Effective date: December 28, 2026  
 App: Deepscan File & Photo Recovery  
 Name on your device: DeepScan File Recovery  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -21,7 +21,7 @@ The app is also listed in some regions and languages as "Deepscan: Hidden Photo 
 
 ## Files on your device
 
-To find recoverable photos, videos, audio and documents, the app scans your device storage. This needs All files access (MANAGE_EXTERNAL_STORAGE) on Android 11 and later, or storage and media access on older versions. The app reads file names, sizes, dates and basic image data needed to show thumbnails and identify recoverable items. Files you choose to restore are written to a folder on your device.
+To find recoverable photos, videos, audio and documents, the app scans your device storage. This needs All files access (MANAGE_EXTERNAL_STORAGE) on Android 11 and later, or storage and media access on older versions. The app reads file names, sizes, dates and basic image data needed to show thumbnails and identify recoverable items. Files you choose to restore are written to the DeepScan folder inside your device's Pictures folder (Pictures/DeepScan). Files restored by older versions of the app are in Pictures/Add_AppName.
 
 On Android 13 and later the app may ask for notification permission for optional reminders. Small preferences (such as reminder streaks, rating-prompt timing and whether you bought Remove Ads) are kept in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
 
@@ -61,7 +61,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > DeepScan File Recovery > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Files you restored are copied to a folder inside the Pictures folder of your device's shared storage (with Images, Videos, Audios and Others subfolders). They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your gallery or Files app).
+Clearing the app's storage in Android Settings (Apps > DeepScan File Recovery > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Files you restored are copied to Pictures/DeepScan in your device's shared storage (Pictures/Add_AppName for files restored by older versions), with Images, Videos, Audios and Others subfolders. They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your gallery or Files app).
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 
