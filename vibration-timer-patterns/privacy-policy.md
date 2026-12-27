@@ -1,6 +1,6 @@
 # Privacy Policy — Vibration Timer &amp; Patterns
 
-Effective date: 8 December 2026  
+Effective date: 27 December 2026  
 Publisher: Techtenstein Services Private Limited  
 Android package: com.vibration.sessiontimer  
 Contact: [contact@techtenstein.com](mailto:contact@techtenstein.com)
@@ -12,7 +12,7 @@ Vibration Timer &amp; Patterns runs timed vibration patterns on your device. It 
 | Information | How it is used | Where it goes |
 | --- | --- | --- |
 | Your selected pattern, timer and intensity | Restores your choices the next time you open the app | Stored in the app's private storage on your device; not sent to a Techtenstein server |
-| Advertising and consent information, when ads are enabled | Requests consent where required; delivers, measures and secures ads | Google Mobile Ads, Google's User Messaging Platform, and the Unity Ads mediation adapter may process IP address, approximate location inferred from IP, device and advertising identifiers, app/ad interactions, and diagnostics. Their handling is governed by their own policies |
+| Advertising and consent information, when ads are enabled | Requests consent where required; delivers, measures and secures ads | Google Mobile Ads, Google's User Messaging Platform, and the Unity Ads mediation adapter may process IP address, approximate location inferred from IP, device and advertising identifiers, app/ad interactions, purchase history, an identifier they assign to you, and diagnostics, including crash logs. Their handling is governed by their own policies |
 | Your Remove Ads purchase, if you make one | Processes the payment and remembers that ads are removed on your device | Handled by Google Play Billing (Google Play version) or Samsung In-App Purchase (Galaxy Store version). The store processes payment and card details; the app receives the purchase status it needs to remove ads and does not send purchase details to a Techtenstein server |
 | A support email you choose to send | Responds to your support request | The message and your email address are handled through Techtenstein's support mailbox; the app has no in-app email collection form |
 
