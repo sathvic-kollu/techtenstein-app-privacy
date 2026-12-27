@@ -66,7 +66,7 @@ On Google Play the app uses Google Play's in-app update feature, which Google pr
 
 ## Contacting us
 
-If you email us at contact@techtenstein.com, we receive your email address and what you write, and use them only to reply. We delete support emails within 12 months after the request is resolved, unless a longer period is required by law.
+If you email us at contact@techtenstein.com, we receive your email address and what you write, and use them only to reply.
 
 ## Sharing and selling
 
