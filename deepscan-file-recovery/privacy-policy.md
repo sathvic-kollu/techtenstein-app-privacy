@@ -1,6 +1,6 @@
 # Privacy Policy — Deepscan File & Photo Recovery
 
-Effective date: December 26, 2026  
+Effective date: December 28, 2026  
 App: Deepscan File & Photo Recovery  
 Name on your device: DeepScan File Recovery  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -16,12 +16,12 @@ The app is also listed in some regions and languages as "Deepscan: Hidden Photo 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
 - Scanning happens on your device: the app never uploads or sends the files it scans; it copies a file only when you choose to restore it.
 - No location: the app does not request location permission.
-- Ads: the app shows ads from Google AdMob and the five mediation partners listed below, subject to your consent choices.
+- Ads: the app shows ads from Google AdMob and the six mediation partners listed below, subject to your consent choices.
 - No analytics or crash-reporting service is built into the app.
 
 ## Files on your device
 
-To find recoverable photos, videos, audio and documents, the app scans your device storage. This needs All files access (MANAGE_EXTERNAL_STORAGE) on Android 11 and later, or storage and media access on older versions. The app reads file names, sizes, dates and basic image data needed to show thumbnails and identify recoverable items. Files you choose to restore are written to a folder on your device.
+To find recoverable photos, videos, audio and documents, the app scans your device storage. This needs All files access (MANAGE_EXTERNAL_STORAGE) on Android 11 and later, or storage and media access on older versions. The app reads file names, sizes, dates and basic image data needed to show thumbnails and identify recoverable items. Files you choose to restore are written to the DeepScan folder inside your device's Pictures folder (Pictures/DeepScan). Files restored by older versions of the app are in Pictures/Add_AppName.
 
 On Android 13 and later the app may ask for notification permission for optional reminders. Small preferences (such as reminder streaks, rating-prompt timing and whether you bought Remove Ads) are kept in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
 
@@ -34,10 +34,13 @@ The free version of the app shows ads (banner, native, interstitial, app-open an
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
 - Pangle (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
+- Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
 
 Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your files or file names.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices. Where it applies to you, you can review or change your choices at any time with Privacy choices in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
+
+Yandex Mobile Ads also receives your consent choice. On every launch, and again after you change your choices, the app passes Yandex a single yes/no consent flag. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case, for example when your US privacy choice cannot be read or before this launch's consent check finishes, it is "no". The app also tells Yandex that you are not to be treated as a child user, because the app is not directed at children.
 
 ## Analytics and crash reports
 
@@ -61,7 +64,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > DeepScan File Recovery > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Files you restored are copied to a folder inside the Pictures folder of your device's shared storage (with Images, Videos, Audios and Others subfolders). They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your gallery or Files app).
+Clearing the app's storage in Android Settings (Apps > DeepScan File Recovery > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Files you restored are copied to Pictures/DeepScan in your device's shared storage (Pictures/Add_AppName for files restored by older versions), with Images, Videos, Audios and Others subfolders. They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your gallery or Files app).
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 
