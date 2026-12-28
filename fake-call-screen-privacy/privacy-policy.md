@@ -12,21 +12,21 @@ This policy explains what information the Fake Call & Screen Privacy app ("the a
 ## Summary
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
-- A contact you pick for a fake call is used on your device only and is never uploaded. The app does not read your photos or videos.
+- A contact you pick for a fake call is used on your device. The app does not upload it. The app does not read your photos or videos.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
 - No analytics or crash-reporting service is built into the app.
 
 ## Fake calls, screen privacy and permissions
 
-- Contacts (optional): if you pick a caller from your contacts, the app reads that contact's name, phone number and photo on your device. It keeps the name, the number and a link to the photo for the fake call screen. It keeps one contact; a new pick replaces it. Your contact list is not uploaded.
+- Contacts (optional): if you pick a caller from your contacts, the app reads that contact's name, phone number and photo on your device. It keeps the name, the number and a link to the photo for the fake call screen. It keeps one contact; a new pick replaces it. The app does not upload this contact or your contact list.
 - Display over other apps: needed to draw the privacy screen or mask, and the fake call screen, over the screen you are using.
 - Notifications (optional, Android 13 and later): used to show a notification while a privacy feature is on.
 - Vibration: short feedback when you drag the floating button to the bin.
 - Foreground service: listed in the app, but this version starts no such service.
 - Internet and network state: used for ads, the consent form, purchases and updates.
 
-If you choose an app to open, the app reads the list of apps with a launcher icon on your device and keeps only your choice. The list is not sent anywhere. The pictures in Gallery mode are part of the app; it does not read your photos or videos.
+If you choose an app to open, the app reads the list of apps with a launcher icon on your device and keeps only your choice. The app does not upload this list. The pictures in Gallery mode are part of the app; it does not read your photos or videos.
 
 The app keeps these in its private storage on your device: the contact you picked (name, phone number and a link to the photo), the chosen feature and app, brightness and ringtone settings, your ad choices, the ad-free time you earned with rewarded ads (when it ends, and when the app last offered it) and your Remove Ads status. If Android backup is turned on for your device, Android may include this data, also the picked contact, in your device backup under your Google account.
 
