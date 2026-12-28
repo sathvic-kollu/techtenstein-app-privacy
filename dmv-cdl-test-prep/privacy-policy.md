@@ -21,6 +21,8 @@ This policy explains what information the USA DMV Permit & CDL Test Prep app ("t
 
 The practice questions are part of the app. The app keeps these in its private storage on your device: your chosen state and licence type, your test results, the questions you answered wrong, your favourite questions, your ad choices, the time and count of ad-free hours you earned, and your Remove Ads status. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account.
 
+Permissions: the app uses Internet and network state for ads, the consent form, purchases and updates. Its list of permissions also contains notifications, foreground service and keeping the device awake. The app's own code does not use these three: it does not ask for the notification permission, shows no notifications and starts no foreground service.
+
 The app is a study aid. It is not affiliated with any government agency. It does not send your answers or results to us or to ad partners.
 
 ## Advertising and consent
