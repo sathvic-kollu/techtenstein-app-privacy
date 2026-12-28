@@ -8,7 +8,7 @@ This policy applies to the Android app "WiFi File Share: FTP Server" (also liste
 
 - No account: the app has no sign-up or sign-in with us.
 - Your files move directly between your device and the devices that connect to it. The app does not upload them to us or to a cloud service.
-- Location permission is used by the app to show the name of your Wi-Fi network. If you allow it, ad partners may also read your location.
+- Version 1.0.9 and later does not ask for or use your device's location.
 - The app shows ads. Google AdMob and its ad partners receive your advertising ID, IP address and device information.
 
 ## 2. Files and network
@@ -23,9 +23,9 @@ The port, user name, password and other settings you enter for the server are st
 
 ## 3. Location
 
-Android requires location permission before an app can read the Wi-Fi network name (SSID). The app itself uses this permission only to show the name of the network you are connected to. This permission is optional: if you refuse it, the server still works and the app shows the connection type instead of the network name. The app does not request background location.
+Version 1.0.9 (version code 10) and later has no location permission. The home screen shows only the type of connection, such as "Connected to Wi-Fi", not the name of your network. The app and the ad software inside it cannot read your device's location. Google and the ad partners can still estimate an approximate location from your IP address (see section 4).
 
-If you allow location, our ad partners' SDKs may also read approximate or precise location from your device to show ads, as described in their policies. If you do not allow location, or turn the permission off in Android Settings, they cannot read your device's location, but they can still estimate an approximate location from your IP address.
+Versions before 1.0.9 asked for location permission to show the name of your Wi-Fi network. If you still use one of them and allowed location, the ad partners' SDKs may also read approximate or precise location from your device to show ads, as described in their policies. Update the app, or turn the permission off in Android Settings, to stop this.
 
 ## 4. Advertising and consent
 
@@ -41,8 +41,6 @@ The free version of the app shows ads (banner, native, interstitial and app-open
 - VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
 Google and these ad partners receive your device's advertising ID, your IP address and device information. They also collect approximate location estimated from the IP address, app and ad interactions, and diagnostics. They use this data to show, personalise and measure ads and to prevent fraud. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses this data](https://policies.google.com/technologies/partner-sites).
-
-If you allow location permission, these partners may also read approximate or precise location from your device (see section 3). The app does not pass your location to Yandex.
 
 The app does not send your files to advertisers.
 
