@@ -1,6 +1,6 @@
 # Privacy Policy — Unzip - Zip RAR 7z Extractor
 
-Effective date: December 26, 2026  
+Effective date: December 28, 2026  
 App: Unzip - Zip RAR 7z Extractor  
 Name on your device: Zip & Unzip Files — File Opener  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -48,6 +48,8 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 ## Updates and Google Play features
 
 To find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app can also use Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it on your device only; it is never sent to us or to anyone else.
+
+On Google Play the app also reads the Play Install Referrer once after installation: the store information about how you found the app (for example the campaign name, such as utm_source, utm_medium and utm_campaign) and the click and install times. It is kept only in the app's private storage on your device and is never sent to Techtenstein or anyone else. It is not read if you turned on Privacy mode in an earlier version of the app.
 
 ## Contacting us
 
