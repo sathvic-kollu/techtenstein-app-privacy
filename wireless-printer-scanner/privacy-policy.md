@@ -40,7 +40,7 @@ The free version of the app shows ads (banner, interstitial, app-open and reward
 
 Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your documents, scans or print jobs.
 
-Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy choices in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
+Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app requests ads only when UMP says your choices allow it; on your first launch that is after the consent check has finished. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy options (ads) in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
 BIGO Ads and, in the Google Play version, VK Ads / myTarget also receive your US state privacy choice. On every launch, and again after you change your choices, the app passes them a yes/no flag. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes. Where the GDPR or UK GDPR applies, your answers in Google's consent form (UMP) reach the ad partners through the consent signals that the form stores and AdMob passes on.
 
@@ -60,7 +60,7 @@ In the Samsung Galaxy Store version, to find out whether an update is required, 
 
 ## Contacting us
 
-If you use Contact us (which opens your email app) or email us at contact@techtenstein.com, we receive your email address and what you write, and use them only to reply. We delete support emails within 12 months after the request is resolved, unless a longer period is required by law.
+If you use Feedback (which opens your email app) or email us at contact@techtenstein.com, we receive your email address and what you write, and use them only to reply. We delete support emails within 12 months after the request is resolved, unless a longer period is required by law.
 
 ## Sharing and selling
 
@@ -70,7 +70,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 Clearing the app's storage in Android Settings (Apps > Wifi Printer Scanner App > Storage > Clear storage) or uninstalling the app removes everything the app stored on your device.
 
-Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
+Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy options (ads) in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 
 ## Children
 

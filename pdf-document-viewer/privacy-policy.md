@@ -25,7 +25,7 @@ When you open a document from another app (for example "Open with" in a file man
 
 The tools (merge, split, compress, lock or unlock with a password, images to PDF, and saving pages as images) run on your device. Their results are saved in Documents/AllPdf on your device (in the Compressed, Merged, Split, Image2Pdf, Images and Lock folders). Passwords you type to lock or unlock a PDF are used on your device only. For images to PDF, you choose pictures from your device's photo library inside the app; they are not uploaded.
 
-When you share a document or image, Android sends it to the app you choose, which handles it under its own policy. When you print, the document goes to the print service you choose.
+When you share a document or image, Android sends it to the app you choose, which handles it under its own policy. When you share a page you saved as an image, the app also adds a copy of it to your gallery; that copy stays until you delete it. When you print, the document goes to the print service you choose.
 
 The app keeps a list of recently opened and starred documents (their file paths) and the last page you read, in its private storage on your device.
 

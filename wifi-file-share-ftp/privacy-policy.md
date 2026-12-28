@@ -19,7 +19,7 @@ FTP does not encrypt file transfers or passwords. Use the app only on a trusted,
 
 Connecting needs the user name and password shown in the app, unless you turn on anonymous access, which is off by default. On a new install, the app creates a random password, with the user name admin. If you installed an earlier version, your server may still use the password admin or still have anonymous access on: check both in the settings. If you turn on anonymous access, any device on the same network can open the shared folder while the server runs.
 
-The port, user name, password and other settings you enter for the server are stored in the app on your device. While the server runs, the app shows a notification (if you allow notifications) and keeps the device awake as needed.
+The port, user name, password and other settings you enter for the server are stored in the app on your device. While the server runs, the app shows a notification (if you allow notifications).
 
 ## 3. Location
 
