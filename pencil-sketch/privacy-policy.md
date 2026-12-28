@@ -14,18 +14,20 @@ The app is also listed in some regions and languages as "Pencil Sketch: Photo to
 ## Summary
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server of its own for the app (Google Firebase services are described below).
-- Your photos are processed on your device and are never uploaded.
+- Your photos are processed on your device; the app does not upload them.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
 - The app uses Firebase Crashlytics, Google Analytics for Firebase and Firebase Remote Config (details below).
 
 ## Photos, camera and notifications
 
-You choose photos from your gallery, or take one with the camera (optional). Sketch effects run on your device, and finished artwork is saved to your gallery (the Pictures/PencilSketch folder) only when you save it. The app reads or writes only the images you pick or save.
+You choose photos from your gallery, or take one with the camera (optional). Sketch effects run on your device, and finished artwork is saved to your gallery (the Pictures/PencilSketch folder) only when you save it. The app reads or writes only the images you take, pick or save.
+
+Photos you take with the camera button in the app and, on Android 10 and later, cropped copies of the photos you edit stay in the app's own folder on your device until you clear the app's storage or uninstall the app.
 
 On Android 13 and later the app may ask for notification permission for optional daily reminders, which are scheduled on your device.
 
-Your settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
+Your settings, your progress (such as streaks and how many pictures you saved or shared), any ad-free time you earned and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include this data, and the camera photos and cropped copies described above, in your device backup under your Google account.
 
 ## Advertising and consent
 
@@ -66,7 +68,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates and Google Play features
 
-In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it on your device only; it is never sent to us or to anyone else.
+In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it in the app's private storage, which Android backup may include; the app does not send this stored copy to us or to anyone else. Google Analytics for Firebase can also read which campaign led to the install, for its own reports.
 
 ## Contacting us
 
@@ -78,7 +80,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Settings > Clear my data erases your settings, progress and streaks, resets your Firebase Analytics identifier and deletes unsent crash reports. Clearing the app's storage in Android Settings (Apps > Pencil Sketch Photo Effects > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Artwork you saved is in the Pictures/PencilSketch folder in your device's shared storage. It stays after you clear storage or uninstall the app, until you delete it yourself (for example in your gallery or Files app). Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
+Settings > Clear my data erases your settings, progress and streaks, resets your Firebase Analytics identifier and deletes unsent crash reports. It does not remove the camera photos and cropped copies in the app's own folder. Clearing the app's storage in Android Settings (Apps > Pencil Sketch Photo Effects > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device, including those photos and copies. Artwork you saved is in the Pictures/PencilSketch folder in your device's shared storage. It stays after you clear storage or uninstall the app, until you delete it yourself (for example in your gallery or Files app). Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 
