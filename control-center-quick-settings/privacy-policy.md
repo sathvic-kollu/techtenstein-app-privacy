@@ -21,9 +21,11 @@ The App saves the following in its private storage on your device:
 
 - **App shortcuts you pick:** to let you add app shortcuts, the App reads the list of apps on your device that have a launcher icon. It saves only the apps you choose. The list is used on your device and is not sent anywhere. The same applies to the music app you may pick for the panel's music control.
 
-- **Panel background:** if you choose a picture from your gallery as the panel background, the App keeps its own copy of that picture (optionally blurred) in its private storage. If you choose your current wallpaper as the background, the App reads it on your device to show it blurred behind the panel.
+- **Panel background:** if you choose a picture from your gallery as the panel background, the App keeps its own copy of that picture (optionally blurred) in its private storage. If you choose your current wallpaper as the background, the App reads it on your device to show it blurred behind the panel. If you choose **Screen blur behind**, the App captures one picture of your screen, whatever it is showing at that moment, when you open the panel and have confirmed Android's own screen-capture prompt, and shows it blurred behind the panel. That picture is kept only in the App's memory. It is reused each time you open the panel until the panel is turned off or stops, and then it is gone. It is not saved to your storage and not sent to us or to anyone else.
 
 - **Recording settings:** resolution, frame rate, bitrate, audio on or off and audio quality.
+
+- **Ad-free time you earned:** if you watch the optional rewarded ad (section 7), when you earned the ad-free time and when it ends.
 
 - **Remove Ads status:** a signed local record saying that Remove Ads is active (section 5). Google's consent tool also stores your ad consent choice on your device (section 7).
 
@@ -34,6 +36,8 @@ The App turns off Android cloud backup and device-to-device transfer for all of 
 ### 1.2 Screenshots and Screen Recordings
 
 Screenshots and recordings are made only when you start them, and they are saved only on your device. The App never uploads them, and we never receive them. See section 4 for where they are saved.
+
+The **Screen blur behind** background (section 1.1) also captures your screen, once, when you open the panel. That picture is used only as the blurred background: it is kept in memory and is never saved or sent. It is off unless you choose it.
 
 ### 1.3 Information Collected Automatically by Google AdMob and Its Mediation Partners
 
@@ -86,6 +90,8 @@ When you tap the screenshot control, the App either asks Android to take its own
 - Android 9 and earlier: in the App's own Pictures folder on your device.
 
 Screenshots taken through Android's system screenshot are saved by Android in its usual screenshot location.
+
+**Screen blur behind** uses the same Android screen-capture feature, with Android's confirmation prompt and a notification during the capture, but the picture is not saved as a file. See "Panel background" in section 1.1. To stop it, choose another panel background.
 
 ### 4.2 Screen Recordings and Microphone
 
@@ -193,7 +199,7 @@ Each special access below is optional unless marked as needed for the panel, and
 
 - **Notifications** (Android 13 and later, optional): shows the ongoing notification that keeps the panel running and lets you stop it, and the screenshot and recording notifications.
 
-- **Foreground services**: keep the floating handle available while you have it turned on, and run screenshots and recordings, each with a visible notification.
+- **Foreground services**: keep the floating handle available while you have it turned on, and run screenshots, the capture for the Screen blur behind background, and recordings, each with a visible notification.
 
 - **Run at startup**: if you had the panel turned on, the App starts it again after your device restarts.
 
@@ -215,7 +221,7 @@ The App is not directed to children under 13, and we do not knowingly collect pe
 
 ### 10.1 Deleting Your Data
 
-- **Everything the App keeps privately:** clear the App's storage in your device settings (Settings > Apps > Control Center > Storage > Clear storage), or uninstall the App. This removes your panel settings, Panel Studio layouts, chosen shortcuts, background picture copy, recording settings, the local Remove Ads record and anything in the App's own folders. Your purchase stays with the store and is restored when you reinstall and use the same store account.
+- **Everything the App keeps privately:** clear the App's storage in your device settings (Settings > Apps > Control Center > Storage > Clear storage), or uninstall the App. This removes your panel settings, Panel Studio layouts, chosen shortcuts, background picture copy, recording settings, earned ad-free time, the local Remove Ads record and anything in the App's own folders. Your purchase stays with the store and is restored when you reinstall and use the same store account.
 
 - **A saved layout:** delete it in Panel Studio.
 
@@ -243,7 +249,7 @@ Because we hold none of your settings or captures, most requests concern only th
 
 ## 11. Data Retention
 
-Your settings, layouts and background picture stay on your device until you clear the App's storage or remove the App. Screenshots and recordings stay in your device storage until you delete them. Media titles from notification access are not kept. Emails you send to us are kept only as long as needed to answer them. Google, the ad partners and Samsung keep data under their own policies, linked in section 6.
+Your settings, layouts and background picture stay on your device until you clear the App's storage or remove the App. Screenshots and recordings stay in your device storage until you delete them. The picture captured for the Screen blur behind background stays in memory only until the panel is turned off or stops. Media titles from notification access are not kept. Emails you send to us are kept only as long as needed to answer them. Google, the ad partners and Samsung keep data under their own policies, linked in section 6.
 
 ## 12. Security
 

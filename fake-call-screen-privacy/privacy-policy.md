@@ -28,7 +28,7 @@ This policy explains what information the Fake Call & Screen Privacy app ("the a
 
 If you choose an app to open, the app reads the list of apps with a launcher icon on your device and keeps only your choice. The list is not sent anywhere. The pictures in Gallery mode are part of the app; it does not read your photos or videos.
 
-The app keeps these in its private storage on your device: the contact you picked (name, phone number and a link to the photo), the chosen feature and app, brightness and ringtone settings, your ad choices and your Remove Ads status. If Android backup is turned on for your device, Android may include this data, also the picked contact, in your device backup under your Google account.
+The app keeps these in its private storage on your device: the contact you picked (name, phone number and a link to the photo), the chosen feature and app, brightness and ringtone settings, your ad choices, the ad-free time you earned with rewarded ads (when it ends, and when the app last offered it) and your Remove Ads status. If Android backup is turned on for your device, Android may include this data, also the picked contact, in your device backup under your Google account.
 
 ## Advertising and consent
 

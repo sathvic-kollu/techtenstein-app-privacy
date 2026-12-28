@@ -23,12 +23,12 @@ The volume booster, bass booster and equalizer use Android's audio effects on yo
 
 - Music and audio files: to play music from your device, the app asks for permission to read your audio files (storage access on older Android versions). The files are read on your device only.
 - Notifications (optional, Android 13 and later): used for playback controls and for the volume panel, which is off until you turn it on.
-- Foreground service: keeps music playing while the app is in the background.
+- Foreground services: one keeps music playing while the app is in the background. If you turn on the volume panel, another keeps that panel in your notifications, so you can change the volume from there, until you turn it off or swipe it away.
 - Internet and network state: used for ads, the consent form, purchases and updates.
 
 In the drum pad you can record a beat and tap Save. The app then saves the pads you tapped and their timing (not microphone audio) as a file in the Documents/drumset folder of your device's shared storage. It is not sent anywhere.
 
-The app keeps these in its private storage on your device: your presets and settings, the theme, the current song and playlist, your ad choices and your Remove Ads status. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account.
+The app keeps these in its private storage on your device: your presets and settings, the theme, the current song and playlist, your ad choices, the ad-free time you earned with rewarded ads (when it ends, and how many you earned that day) and your Remove Ads status. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account.
 
 ## Advertising and consent
 
