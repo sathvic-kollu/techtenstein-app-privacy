@@ -24,6 +24,7 @@ The volume booster, bass booster and equalizer use Android's audio effects on yo
 - Music and audio files: to play music from your device, the app asks for permission to read your audio files (storage access on older Android versions). The files are read on your device only.
 - Notifications (optional, Android 13 and later): used for playback controls and for the volume panel, which is off until you turn it on.
 - Foreground services: one keeps music playing while the app is in the background. If you turn on the volume panel, another keeps that panel in your notifications, so you can change the volume from there, until you turn it off or swipe it away.
+- Vibration: a short vibration when you turn the volume control or move the drum pad volume.
 - Internet and network state: used for ads, the consent form, purchases and updates.
 
 In the drum pad you can record a beat and tap Save. The app then saves the pads you tapped and their timing (not microphone audio) as a file in the Documents/drumset folder of your device's shared storage. It is not sent anywhere.
