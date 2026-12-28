@@ -1,6 +1,6 @@
 # Privacy Policy — TagScan: Hidden Tracker Finder
 
-Effective date: December 26, 2026  
+Effective date: December 28, 2026  
 App: TagScan: Hidden Tracker Finder  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
 Android package: com.tagscan.app  
@@ -11,8 +11,8 @@ This policy explains what information the TagScan: Hidden Tracker Finder app ("t
 ## Summary
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server of its own for the app (Google Firebase services are described below).
-- Bluetooth scanning happens on your device. Location is used only if you turn on Enhanced protection, while the app is in use, and stays on your device unless you export and share a report yourself.
-- The app never gives your device location to ad partners.
+- Bluetooth scanning happens on your device. Location is used only if you turn on Enhanced protection, while the app is in use; the trail of places where a tracker was seen stays on your device unless you export and share a report yourself.
+- Location and ads: if you allow location, ad partners such as InMobi may also receive it to show more relevant ads (see Advertising and consent).
 - Ads: the app shows ads from Google AdMob and the five mediation partners listed below, subject to your consent choices.
 - The app uses Firebase Crashlytics, Google Analytics for Firebase and Firebase Remote Config (details below).
 
@@ -36,7 +36,7 @@ The free version of the app shows ads (banner, native, interstitial, app-open an
 - Pangle (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). The app does not pass your device location, scan results or alerts to them.
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). If you allow location, ad partner software in the app, in particular InMobi, may also receive your device's location (precise or approximate, depending on what you allow) while the app is open, to show more relevant ads. If you don't allow location, or turn the permission off in Android Settings, they can't get your device's location. The app does not give them your scan results, alerts or location trail.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy choices in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
