@@ -1,6 +1,6 @@
 # Privacy Policy — Wireless Printer & PDF Scanner
 
-Effective date: December 28, 2026  
+Effective date: December 29, 2026  
 App: Wireless Printer & PDF Scanner  
 Name on your device: Wifi Printer Scanner App  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -23,7 +23,7 @@ You choose the files, photos or documents to print or scan. The app processes th
 
 If you open a web page or web service (for example webmail) in the app to print it, the page is loaded directly from that website, which receives the usual web request data (such as your IP address) and anything you sign in with, under its own policy. The app does not send your browsing to Techtenstein.
 
-Your settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
+Your settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account; the Remove Ads status is left out.
 
 ## Advertising and consent
 
@@ -56,7 +56,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates and Google Play features
 
-To find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app can also use Google Play's in-app update feature, which Google provides under its own policy.
+In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update feature, which Google provides under its own policy.
 
 ## Contacting us
 

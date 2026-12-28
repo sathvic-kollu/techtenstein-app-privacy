@@ -29,7 +29,7 @@ Your settings and whether you bought Remove Ads are stored in the app's private 
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, interstitial, app-open and rewarded ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+The free version of the app shows ads (banner, interstitial, app-open and optional rewarded ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
@@ -40,7 +40,7 @@ The free version of the app shows ads (banner, interstitial, app-open and reward
 - BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
 - VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your photos or artwork.
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). The app does not have location permission, so ad partners cannot read your device's location through the app. They do not receive your photos or artwork.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy choices in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
@@ -66,11 +66,11 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates and Google Play features
 
-To find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app can also use Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it on your device only; it is never sent to us or to anyone else.
+In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it on your device only; it is never sent to us or to anyone else.
 
 ## Contacting us
 
-If you use Contact us (which opens your email app) or email us at contact@techtenstein.com, we receive your email address and what you write, and use them only to reply. We delete support emails within 12 months after the request is resolved, unless a longer period is required by law.
+If you use Contact us, your email app opens a message to contact@techtenstein.com with the app version, Android version and device model filled in; you can edit it before sending. We receive your email address and what you write, and use them only to reply. We delete support emails within 12 months after the request is resolved, unless a longer period is required by law.
 
 ## Sharing and selling
 
@@ -78,7 +78,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Clearing the app's storage in Android Settings (Apps > Pencil Sketch Photo Effects > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Artwork you saved is in the Pictures/PencilSketch folder in your device's shared storage. It stays after you clear storage or uninstall the app, until you delete it yourself (for example in your gallery or Files app). Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
+Settings > Clear my data erases your settings, progress and streaks, resets your Firebase Analytics identifier and deletes unsent crash reports. Clearing the app's storage in Android Settings (Apps > Pencil Sketch Photo Effects > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device. Artwork you saved is in the Pictures/PencilSketch folder in your device's shared storage. It stays after you clear storage or uninstall the app, until you delete it yourself (for example in your gallery or Files app). Analytics and crash data held by Firebase is deleted under Google's retention settings; email us to ask for earlier deletion.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 

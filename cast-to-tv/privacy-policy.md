@@ -59,13 +59,17 @@ Yandex Mobile Ads also receives your consent choice. On every launch, and again 
 
 You can buy an optional one-time "Remove Ads" item. On Google Play the purchase is processed by Google Play Billing; on Galaxy Store it is processed by Samsung In-App Purchase. Techtenstein does not receive your card or payment details. The app checks with the store whether you own the item so that the purchase is restored after reinstalling or clearing data. Google and Samsung process purchase data under their own privacy policies.
 
+## Updates
+
+To find out whether an update is required, the app uses Google Play's in-app update feature in the Google Play version. In the Samsung Galaxy Store version it downloads a small version file from GitHub Pages (sathvic-kollu.github.io); GitHub receives your IP address and basic request data, as with any web request. On Google Play the app also uses Google Play's in-app review feature. Google provides both features under its own policy.
+
 ## Contacting us
 
 If you use Contact Us, your email app opens a message to contact@techtenstein.com with the app version, Android version and device model filled in; you can edit it before sending. We use your email and message only to reply, and delete support emails within 12 months after the request is resolved, unless a longer period is required by law.
 
 ## Sharing and selling
 
-Techtenstein does not sell your personal information for money and does not share your media. Where personalised ads count as "sharing" for cross-context behavioural (targeted) advertising under US state privacy laws, you can limit this in the app under Settings > Privacy choices (shown where it applies) or by resetting or deleting your advertising ID in Android Settings. Data reaches third parties only as described above (ad partners, Google Cast, the app stores, and the websites you open). We may disclose information if required by law.
+Techtenstein does not sell your personal information for money and does not share your media. Where personalised ads count as "sharing" for cross-context behavioural (targeted) advertising under US state privacy laws, you can limit this in the app under Settings > Privacy choices (shown where it applies) or by resetting or deleting your advertising ID in Android Settings. Data reaches third parties only as described above (ad partners, Google Cast, the app stores, GitHub for the update check, and the websites you open). We may disclose information if required by law.
 
 ## Your rights
 

@@ -1,6 +1,6 @@
 # Privacy Policy — Deepscan File & Photo Recovery
 
-Effective date: December 28, 2026  
+Effective date: December 29, 2026  
 App: Deepscan File & Photo Recovery  
 Name on your device: DeepScan File Recovery  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -23,7 +23,7 @@ The app is also listed in some regions and languages as "Deepscan: Hidden Photo 
 
 To find recoverable photos, videos, audio and documents, the app scans your device storage. This needs All files access (MANAGE_EXTERNAL_STORAGE) on Android 11 and later, or storage and media access on older versions. The app reads file names, sizes, dates and basic image data needed to show thumbnails and identify recoverable items. Files you choose to restore are written to the DeepScan folder inside your device's Pictures folder (Pictures/DeepScan). Files restored by older versions of the app are in Pictures/Add_AppName.
 
-On Android 13 and later the app may ask for notification permission for optional reminders. Small preferences (such as reminder streaks, rating-prompt timing and whether you bought Remove Ads) are kept in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
+On Android 13 and later the app may ask for notification permission for optional reminders. Small preferences (such as reminder streaks, rating-prompt timing and whether you bought Remove Ads) are kept in the app's private storage. If Android backup is turned on for your device, Android may include these preferences in your device backup under your Google account; the Remove Ads status is left out.
 
 ## Advertising and consent
 
@@ -56,7 +56,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates and Google Play features
 
-To find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app can also use Google Play's in-app update feature, which Google provides under its own policy.
+In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update feature, which Google provides under its own policy.
 
 ## Contacting us
 

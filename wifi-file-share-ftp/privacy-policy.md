@@ -1,88 +1,92 @@
-# Privacy Policy — WiFi File Share: FTP Transfer
+# Privacy Policy for WiFi File Share: FTP Server
 
-Effective date: December 28, 2026  
-App: WiFi File Share: FTP Transfer  
-Name on your device: Swift FTP  
-Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
-Android package: com.swiftftp.wififtpserver  
-Contact: [contact@techtenstein.com](mailto:contact@techtenstein.com)
+Last updated: 29 December 2026
 
-This policy explains what information the WiFi File Share: FTP Transfer app ("the app") uses, why, and who receives it. It applies to the versions of the app distributed on Google Play and on Samsung Galaxy Store.
+This policy applies to the Android app "WiFi File Share: FTP Server" (also listed as "WiFi File Share: FTP Transfer" and "WiFi File Share & FTP Client"; name on your device: Swift FTP; package com.swiftftp.wififtpserver; "the app"), on Google Play and Samsung Galaxy Store. It is developed by TechTenStein Services Private Limited ("Techtenstein"). It explains what information the app uses, why, and who receives it.
 
-## Summary
+## 1. Summary
 
-- No account: the app has no sign-up or sign-in with us, and Techtenstein runs no server that receives your data from the app.
-- Your files stay on your network: the app runs an FTP server on your phone, and files move only between your phone and the devices on your local Wi-Fi network or hotspot that connect to it. Nothing is uploaded to Techtenstein.
-- The app asks for location permission so that Android lets it show the name of your Wi-Fi network.
-- Location and ads: if you allow location, ad partners such as InMobi may also receive it to show more relevant ads (see Advertising and consent).
-- Ads: the app shows ads from Google AdMob and the five mediation partners listed below, subject to your consent choices.
-- No analytics or crash-reporting service is built into the app (no Firebase).
+- No account: the app has no sign-up or sign-in with us.
+- Your files move directly between your device and the devices that connect to it. The app does not upload them to us or to a cloud service.
+- Location permission is used by the app to show the name of your Wi-Fi network. If you allow it, ad partners may also read your location.
+- The app shows ads. Google AdMob and its ad partners receive your advertising ID, IP address and device information.
 
-## The FTP server and your files
+## 2. Files and network
 
-When you start the server, the app runs an FTP server on your phone and shows its local address (for example ftp://192.168.1.5:2221) as text and as a QR code. Other devices on the same Wi-Fi network or hotspot, such as your computer, can then connect to it with an FTP client to browse, download, upload, rename and delete files in the folder you share (by default your phone's main storage; you can choose another folder and a read-only mode in FTP settings). Files are transferred directly between your devices over your local network. File names and contents are never sent to Techtenstein or to ad partners.
+The app runs an FTP server on your device. To let you view, download and upload files over your local network, it needs file access: All files access on Android 11 and later, or storage access on Android 10 and older. Files are sent only to devices that connect to the server you start. The app shows your device's local IP address and port so that you can connect.
 
-Please note:
+FTP does not encrypt file transfers or passwords. Use the app only on a trusted, password-protected Wi-Fi network, and stop the server when you are done.
 
-- Anonymous access is on by default, so any device on the same network can connect while the server is running. You can turn anonymous access off in FTP settings and set your own user name and password.
-- FTP is not an encrypted protocol. Data and any user name and password you set travel unencrypted on your local network. Use the server only on networks you trust and stop it when you are done.
-- While the server runs, Android shows a notification with the running time. The server stops when you stop it, and Android may stop it after its daily time limit for this kind of background task.
+Connecting needs the user name and password shown in the app, unless you turn on anonymous access, which is off by default. On a new install, the app creates a random password, with the user name admin. If you installed an earlier version, your server may still use the password admin or still have anonymous access on: check both in the settings. If you turn on anonymous access, any device on the same network can open the shared folder while the server runs.
 
-Your FTP settings (port, shared folder, access mode, and the user name and password you set) are stored in the app's private storage on your device and are never sent to us. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account. Whether you bought Remove Ads is kept on your device only and is excluded from backups; the app asks the store again on each launch.
+The port, user name, password and other settings you enter for the server are stored in the app on your device. While the server runs, the app shows a notification (if you allow notifications) and keeps the device awake as needed.
 
-## Permissions
+## 3. Location
 
-- All files access (Android 11 and later) or storage access (older versions): to share the folder you choose with the devices that connect to the server, and to save the files they upload.
-- Location: Android only reveals the name (SSID) of the connected Wi-Fi network to apps that hold location permission. The app itself uses it only to show the network name on the home screen; it does not read your GPS position and does not send your location to Techtenstein. Ad partner software in the app may use the permission as described under Advertising and consent.
-- Wi-Fi and network state: to find your phone's local IP address, check whether Wi-Fi or a hotspot is on and run the server on your local network.
-- Notifications and foreground service: to keep the server running during transfers and show that it is running.
-- Internet: to load ads and consent forms, to check for required updates and to talk to the app store about your purchase.
-- Advertising ID: used by Google and the ad partners for ads, as described below.
+Android requires location permission before an app can read the Wi-Fi network name (SSID). The app itself uses this permission only to show the name of the network you are connected to. This permission is optional: if you refuse it, the server still works and the app shows the connection type instead of the network name. The app does not request background location.
 
-## Advertising and consent
+If you allow location, our ad partners' SDKs may also read approximate or precise location from your device to show ads, as described in their policies. If you do not allow location, or turn the permission off in Android Settings, they cannot read your device's location, but they can still estimate an approximate location from your IP address.
 
-The free version of the app shows ads (banner, interstitial, native and app-open ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+## 4. Advertising and consent
+
+The free version of the app shows ads (banner, native, interstitial and app-open ads) through Google AdMob. AdMob may also fill ads through these mediation partners, whose software is included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
-- Pangle (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
+- Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
+- Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
+- VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). If you allow location, ad partner software in the app, in particular InMobi, may also receive your device's location (precise or approximate, depending on what you allow) while the app is open, to show more relevant ads. If you don't allow location, or turn the permission off in Android Settings, they can't get your device's location. They do not receive your files, file names or FTP settings.
+Google and these ad partners receive your device's advertising ID, your IP address and device information. They also collect approximate location estimated from the IP address, app and ad interactions, and diagnostics. They use this data to show, personalise and measure ads and to prevent fraud. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. See [how Google uses this data](https://policies.google.com/technologies/partner-sites).
 
-Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy options (ad consent) in the app's FTP settings screen (shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
+If you allow location permission, these partners may also read approximate or precise location from your device (see section 3). The app does not pass your location to Yandex.
 
-## Analytics and crash reports
+The app does not send your files to advertisers.
 
-The app contains no analytics or crash-reporting service of its own (no Firebase).
+Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland). Your answers reach the ad partners through the consent signals that the form stores and AdMob passes on. UMP also records US state privacy choices, and the app passes your US choice to Pangle, Unity Ads and Liftoff Monetize. Where it applies to you, you can review or change your choices at any time with Privacy options in the app. You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ads.
 
-## Remove Ads purchase
+BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US state privacy choice as a yes/no flag on every launch and again after you change your choices. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes.
 
-You can buy an optional one-time "Remove Ads" item. On Google Play the purchase is processed by Google Play Billing; on Galaxy Store it is processed by Samsung In-App Purchase. Techtenstein does not receive your card or payment details. The app asks the store whether you own the item, keeps that answer on your device, and restores it after you reinstall. Google ([privacy policy](https://policies.google.com/privacy)) and Samsung ([privacy policy](https://www.samsung.com/global/privacy/)) process purchase data under their own policies.
+Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case it is "no". The app also tells Yandex that you are not to be treated as a child user, because the app is not directed at children.
 
-## Updates
+## 5. Remove Ads purchase
 
-On Google Play the app uses Google Play's in-app update feature, which Google provides under its own policy, to find out whether an update is required. In the Galaxy Store version the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io) for the same purpose; GitHub receives your IP address and basic request data, as with any web request, and no personal data is sent.
+You can buy an optional one-time "Remove Ads" item. On Google Play the purchase is processed by Google Play Billing; on Samsung Galaxy Store it is processed by Samsung In-App Purchase. We do not receive your card or payment details. The app asks the store whether you own the item and keeps that answer on your device.
 
-## Contacting us
+- [Google privacy policy](https://policies.google.com/privacy)
+- [Samsung privacy policy](https://www.samsung.com/global/privacy/)
 
-If you email us at contact@techtenstein.com, we receive your email address and what you write, and use them only to reply.
+## 6. Other permissions and updates
 
-## Sharing and selling
+- Internet, network and Wi-Fi state: to run the FTP server, load ads and contact the app store.
+- Notifications and foreground service: to keep the server running and show that it is on. Notification permission is optional; the server also works without it.
+- Advertising ID: used by Google AdMob and its ad partners, as described above.
 
-Techtenstein does not sell your personal information for money. Where personalised ads count as "sharing" for cross-context behavioural advertising (also called targeted advertising) under US state privacy laws, you can limit this with the choices in "Advertising and consent" above. Data reaches third parties only as described above (Google and the ad partners, the app stores and the services named in this policy). We may disclose information if required by law.
+The app checks whether an update is required. The Google Play version uses Google Play's in-app update feature. The Samsung Galaxy Store version downloads a small version file from GitHub Pages (sathvic-kollu.github.io); GitHub receives your IP address and basic request data, as with any web request. If Android backup is turned on for your device, Android may include other app settings, such as the shared folder you chose, in your device backup under your Google account. The server's port, user name, password and access settings, and the Remove Ads status, are left out.
 
-## Your rights and deleting your data
+## 7. Sharing and selling
 
-Clearing the app's storage in Android Settings (Apps > Swift FTP > Storage > Clear storage) or uninstalling the app removes the data the app keeps in its private storage on your device, including your FTP settings. Files in your shared folder, including files other devices uploaded to it, are ordinary files in your device's storage. They stay after you clear storage or uninstall the app, until you delete them yourself (for example in your Files app).
+We do not sell your personal information for money. Where personalised ads count as "sharing" for targeted advertising under US state privacy laws, you can limit this with the choices in the advertising section above. Data reaches third parties only as described in this policy. We may disclose information if required by law.
 
-Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy options in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
+## 8. Your rights and deleting your data
 
-## Children
+Uninstalling the app, or clearing its storage in Android Settings, removes the settings it keeps on your device. Files you transferred stay in your device's storage until you delete them.
 
-The app is intended for a general audience and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, contact us and we will delete it.
+Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any request. For data held by Google, Samsung or an ad partner, you can also contact that company directly. You may complain to your local data protection authority.
 
-## Security and changes
+## 9. Children's privacy
 
-Data the app keeps on your device is protected by Android's app storage protections. Transfers through the FTP server are not encrypted (see "The FTP server and your files"). No method of storage or transmission is completely secure. If our practices change, we will update this policy and its effective date. Questions: [contact@techtenstein.com](mailto:contact@techtenstein.com).
+The app is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has given us personal information, contact us and we will delete it.
+
+## 10. Security and changes
+
+Data the app keeps on your device is protected by Android's app storage protections. No method of storage or transmission is completely secure. We may update this policy; the new version will be posted on this page with a new date.
+
+## 11. Contact us
+
+TechTenStein Services Private Limited (Techtenstein)  
+Email: [contact@techtenstein.com](mailto:contact@techtenstein.com)  
+Website: [techtenstein.com](https://techtenstein.com)

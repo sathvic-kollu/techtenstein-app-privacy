@@ -1,6 +1,6 @@
 # Privacy Policy — Math Camera Solver
 
-Effective date: December 28, 2026  
+Effective date: December 29, 2026  
 Publisher: Techtenstein Services Private Limited  
 Android package: app.math.camera.solver  
 Contact: [contact@techtenstein.com](mailto:contact@techtenstein.com)
@@ -35,6 +35,10 @@ Yandex Mobile Ads also receives your consent choice. On every launch, and again 
 You can buy an optional one-time "Remove Ads" item. On Google Play the purchase is processed by Google Play Billing; on Galaxy Store it is processed by Samsung In-App Purchase. Techtenstein does not receive your card or payment details. Once you own Remove Ads, the app stops requesting ads.
 
 Techtenstein does not sell your personal information for money. Where personalised ads count as "sharing" for cross-context behavioural advertising (also called targeted advertising) under US state privacy laws, you can limit this with the choices above.
+
+## Updates
+
+To find out whether an update is required, the app uses Google Play's in-app update feature in the Google Play version. In the Samsung Galaxy Store version it downloads a small version file from GitHub Pages (sathvic-kollu.github.io); GitHub receives your IP address and basic request data, as with any web request. Google provides its feature under its own policy.
 
 ## Retention and your choices
 

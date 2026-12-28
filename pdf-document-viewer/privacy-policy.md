@@ -1,6 +1,6 @@
 # Privacy Policy — PDF & Office Document Viewer
 
-Effective date: December 28, 2026  
+Effective date: December 29, 2026  
 App: PDF & Office Document Viewer  
 Name on your device: PDF Document Viewer and Reader  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -71,7 +71,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates
 
-On Galaxy Store, to find out whether an update is required, the app downloads a small version file from GitHub Pages (https://sathvic-kollu.github.io/app-min-versions/com.pdfviewer.documentreader.json). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app uses Google Play's in-app update feature, which Google provides under its own policy.
+On Galaxy Store, to find out whether an update is required, the app downloads a small version file from GitHub Pages (https://sathvic-kollu.github.io/app-min-versions/com.pdfviewer.documentreader.json). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy.
 
 ## Data kept on your device
 

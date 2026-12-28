@@ -1,6 +1,6 @@
 # Privacy Policy — Voice Recorder
 
-Effective date: December 28, 2026  
+Effective date: December 29, 2026  
 App: Voice Recorder  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
 Android package: app.voicerecorder.audiomemos  
@@ -18,9 +18,9 @@ This policy explains what information the Voice Recorder app ("the app") uses, w
 
 ## Microphone and recordings
 
-The app uses the microphone only while you are recording. Recordings are saved on your device, and converting or editing them (for example changing the format) is done on your device with the FFmpeg library. A recording leaves your device only if you share it with another app yourself.
+The app uses the microphone only while you are recording. Recordings are saved on your device, and converting or editing them (for example changing the format) is done on your device with the FFmpeg library. A recording leaves your device only if you share it with another app yourself, or if you move it to a new phone with Android's phone-to-phone transfer (see below).
 
-Your settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
+Your recordings, the recording list, your settings and whether you bought Remove Ads are stored in the app's private storage. The app excludes all of them from Android's cloud backup to your Google account, so none of them is uploaded there or restored from there. If you move to a new phone with Android's direct phone-to-phone transfer (by cable or a direct wireless connection, without a cloud upload) and your old phone runs Android 9 or later, your recordings move to the new phone together with the recording list, your recording and sorting settings, your language choice and the record that you accepted the terms. On Android 7 and 8, nothing from the app is transferred. Your ad consent choices, the microphone prompt status, any ad-free time earned by watching a video and the Remove Ads status are never transferred. On the new phone, Remove Ads is restored from the store where you bought it.
 
 ## Advertising and consent
 
@@ -53,7 +53,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates and Google Play features
 
-To find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app can also use Google Play's in-app update feature, which Google provides under its own policy.
+In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update feature, which Google provides under its own policy.
 
 ## Contacting us
 
