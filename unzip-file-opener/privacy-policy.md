@@ -54,7 +54,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates and Google Play features
 
-In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it in the app's private storage, which Android backup may include; the app never sends it to us or to anyone else.
+In the Samsung Galaxy Store version, to find out whether an update is required, the app downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy. On first launch the app reads the Google Play install referrer (which campaign, if any, led to the install) and keeps it in the app's private storage, which Android backup may include. Ad partners such as Yandex and, on Google Play, VK Ads / myTarget, may also be able to read it.
 
 ## Contacting us
 
