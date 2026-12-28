@@ -15,7 +15,7 @@ This policy explains what information the PDF & Office Document Viewer app ("the
 - Your documents stay on your device: PDFs, Word, Excel, PowerPoint, text and image files are opened, edited and converted on your device. The app never uploads them. A document leaves your device only when you choose to share or print it.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the six mediation partners listed below, subject to your consent choices.
-- The app uses Google Firebase Remote Config and Google Analytics for Firebase, described below. It contains no crash-reporting service.
+- Some versions of the app use Google Firebase Remote Config and Google Analytics for Firebase, described below. The app contains no crash-reporting service.
 
 ## Documents and files on your device
 
@@ -46,13 +46,13 @@ Google and these ad partners can collect and share your IP address, approximate 
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app requests ads only when UMP says your choices allow it; on your first launch that is after the consent check has finished. UMP also records US state privacy choices. Where it applies to you, you can review or change your choices at any time with Privacy options in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
-The app also passes your US state privacy choice to Pangle, Unity Ads and Liftoff Monetize, before the ads SDK starts and again after you change your choices. When you have opted out of the sale or sharing of your personal information, or when the stored choice cannot be read correctly, the app tells them you have opted out. When no US privacy choice is stored, the app does not set one on your behalf. The app does not set a separate US privacy flag for Meta Audience Network or InMobi.
+The app also passes your US state privacy choice to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network, before the ads SDK starts and again after you change your choices. When you have opted out of the sale or sharing of your personal information, or when the stored choice cannot be read correctly, the app tells them you have opted out (for Meta, by turning on Limited Data Use). When no US privacy choice is stored, the app does not set one on your behalf. The app does not set a separate US privacy flag for InMobi.
 
 Yandex Mobile Ads also receives your consent choice. On every launch, and again after you change your choices, the app passes Yandex a single yes/no consent flag. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case, for example when your US privacy choice cannot be read or before this launch's consent check finishes, it is "no". The app also tells Yandex that you are not to be treated as a child user, because the app is not directed at children. The app does not pass your location to Yandex.
 
 ## Firebase Remote Config and Google Analytics for Firebase
 
-The app uses two Google Firebase services ([Google's privacy policy](https://policies.google.com/privacy), [Firebase privacy information](https://firebase.google.com/support/privacy)):
+Some versions of the app use two Google Firebase services ([Google's privacy policy](https://policies.google.com/privacy), [Firebase privacy information](https://firebase.google.com/support/privacy)):
 
 - Remote Config: after the consent check, the app downloads settings that choose which ad units are shown in which place; they take effect at the next start of the app. Firebase receives an installation identifier, your IP address and basic device and app information, as with any request to Firebase.
 - Google Analytics for Firebase: the Firebase SDK automatically collects app usage events (such as the first open, sessions, screens viewed and in-app purchases), together with an app-instance identifier, device model, Android version, language, approximate location (for example country) derived from your IP address, and, where ad storage is allowed, your advertising ID. It is linked to Google AdMob for ad measurement. The app logs no events of its own and never sends your documents, file names or file contents.
