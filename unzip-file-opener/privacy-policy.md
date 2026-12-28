@@ -12,7 +12,7 @@ This policy explains what information the Unzip - Zip RAR 7z Extractor app ("the
 ## Summary
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
-- Your files stay with you: archives are created and extracted on your device and are never uploaded.
+- Your files stay with you: archives are created and extracted on your device; the app does not upload them.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
 - No analytics or crash-reporting service is built into the app (no Firebase).
@@ -21,7 +21,7 @@ This policy explains what information the Unzip - Zip RAR 7z Extractor app ("the
 
 To browse, compress and extract your files, the app asks for file access: All files access on Android 11 and later, or storage access on Android 10 and older. The app reads and writes only the files and folders you work with, on your device. File names and contents are never sent to Techtenstein or to ad partners. A notification may be shown while a long task (for example extracting a large archive) runs.
 
-Your settings and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include these settings in your device backup under your Google account.
+Your settings, any ad-free time you earned, a daily-use counter (how many days in a row you opened the app, and when you last opened it) and whether you bought Remove Ads are stored in the app's private storage. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account. Files extracted without file access are kept in the app's own folder and may also be included in that backup.
 
 ## Advertising and consent
 
