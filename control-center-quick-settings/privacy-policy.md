@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 26 December 2026  
-**Last updated:** 26 December 2026
+**Effective date:** 29 December 2026  
+**Last updated:** 29 December 2026
 
 This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **Control Center: Quick Panel**, handles information when you use the mobile application Control Center: Quick Panel (package app.controlcenter.quicksettings.ios, the "App"). On your device the App's name is shown as "Control Center".
 
@@ -37,7 +37,7 @@ Screenshots and recordings are made only when you start them, and they are saved
 
 ### 1.3 Information Collected Automatically by Google AdMob and Its Mediation Partners
 
-The free version of the App shows ads from Google AdMob, which may fill them through the mediation partners listed in section 6 (Meta Audience Network, InMobi, Liftoff Monetize, Pangle and Unity Ads). When an ad is requested or shown, the advertising software of Google and of these partners in the App may collect the following, for advertising, ad measurement (analytics), fraud prevention and its own operation:
+The free version of the App shows ads from Google AdMob, which may fill them through the mediation partners listed in section 6 (eight in the Google Play version, seven in the Samsung Galaxy Store version). When an ad is requested or shown, the advertising software of Google and of these partners in the App may collect the following, for advertising, ad measurement (analytics), fraud prevention and its own operation:
 
 - **Device identifiers:** your device's resettable Advertising ID and Google's app set ID.
 
@@ -45,9 +45,11 @@ The free version of the App shows ads from Google AdMob, which may fill them thr
 
 - **IP address and approximate location:** a city- or region-level location may be derived from your IP address. The App has no location permission and never uses precise location.
 
-- **Ad interactions and diagnostics:** ad impressions and clicks, and the advertising software's own crash logs and performance data.
+- **Ad interactions and diagnostics:** ad impressions and clicks, and the advertising software's own crash logs and performance data. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also uses diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention.
 
-The App contains no advertising software other than Google AdMob and the five mediation partners in section 6. Ads are never shown inside the floating panel. Where the consent form applies to you (section 7), no ad request is made until you answer it. Your answer decides whether ads are personalised; it does not stop Google and the partner that serves an ad from receiving the technical data above when an ad is requested. Buying Remove Ads stops all ad requests.
+- **Unity Ads:** according to Unity, its SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality).
+
+The App contains no advertising software other than Google AdMob and the mediation partners in section 6. Ads are never shown inside the floating panel. Where the consent form applies to you (section 7), no ad request is made until you answer it. Your answer decides whether ads are personalised; it does not stop Google and the partner that serves an ad from receiving the technical data above when an ad is requested. Buying Remove Ads stops all ad requests.
 
 ### 1.4 Email
 
@@ -101,7 +103,7 @@ Screenshots and recordings are never uploaded by the App. If you share one, you 
 
 The App offers a single one-time purchase, "Remove Ads". It removes the ads. It does not unlock other features; device controls and saved layouts work without it. On Google Play it is processed by Google Play Billing; on Samsung Galaxy Store it is processed by Samsung In-App Purchase, under Samsung's privacy policy. We never see or store your payment details.
 
-The App checks your purchase on your device only, with the store's own software; there is no purchase server of ours. It stores only a signed local record that Remove Ads is active (the product and when it was last checked), not your order number or payment details. That record is valid for at most one day; the App re-checks with the store when you open its main screen and when you tap **Restore purchase** on the Remove Ads screen.
+The App checks your purchase on your device only, with the store's own software; there is no purchase server of ours. It stores only a signed local record that Remove Ads is active (the product and when it was last checked), not your order number or payment details. The App re-checks with the store when you open its main screen and when you tap **Restore purchase** on the Remove Ads screen. The record stays until the store answers that there is no purchase, for example after a refund.
 
 **Older versions:** versions of the App released before the current one checked a Remove Ads purchase or restore through a purchase-verification service we ran on Cloudflare. That service received the store-issued purchase token or ID, the store name, the app package and product ID, and (as for any connection) your IP address. It kept only a hash of the purchase credential with the store, product and entitlement status, used for restoring purchases and preventing fraud, never for advertising. The current version no longer uses it. To ask us to delete a record kept by that service, write to the address in section 15; do not send purchase tokens, passwords or card details by email.
 
@@ -109,7 +111,7 @@ The App checks your purchase on your device only, with the store's own software;
 
 Each service below processes data under its own privacy policy.
 
-- **Google AdMob** (Google LLC) serves the native and interstitial ads in the free version, and the rewarded ad in versions that offer it (section 7). [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+- **Google AdMob** (Google LLC) serves the ads in the free version (section 7). [Google Privacy Policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
 
 - **Google User Messaging Platform (UMP)** (Google LLC) checks whether consent is needed in your region, shows the consent form and stores your choice. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -121,15 +123,21 @@ Each service below processes data under its own privacy policy.
 
 - **Liftoff Monetize (Vungle)** — [privacy policy](https://liftoff.io/privacy-policy/)
 
-- **Pangle** (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
+- **Pangle** (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 
 - **Unity Ads** (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
+
+- **Yandex Mobile Ads** (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+
+- **BIGO Ads** (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
+
+- **VK Ads / myTarget** (operated by VK; Google Play version only) — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
 - **Google Play Billing** (Google LLC, Google Play version) processes the Remove Ads purchase. [Google Privacy Policy](https://policies.google.com/privacy)
 
 - **Samsung In-App Purchase** (Samsung Electronics, Galaxy Store version) processes the Remove Ads purchase. [Samsung Privacy Policy](https://www.samsung.com/global/privacy/)
 
-- **GitHub Pages** (GitHub, Inc.): to find out whether an update is required, the App downloads a small version file from sathvic-kollu.github.io. GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- **GitHub Pages** (GitHub, Inc.): to find out whether an update is required, the Samsung Galaxy Store version of the App downloads a small version file from sathvic-kollu.github.io. GitHub receives your IP address and basic request data, as with any web request; no other data is sent. The Google Play version uses Google Play's in-app update feature instead. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 ## 7. Advertising and Your Consent
 
@@ -137,9 +145,15 @@ The free version of the App is supported by advertising, shown only on the App's
 
 - One native ad, marked as an ad, on the App's main settings screen and on the Gestures screen.
 
+- A banner ad at the bottom of the Custom controls, Music app and Recording settings screens.
+
+- An app-open (full-screen) ad may appear when you come back to the App after at least one minute away: at most once in 30 minutes, never while a recording is running, and never on the Remove Ads or permission screens.
+
 - An interstitial (full-screen) ad may appear when you return to the main screen after finishing a settings change: never in the first minute of a session, only after at least 3 completed changes, at least 2 minutes apart, and at most 2 times per session.
 
-- In versions that offer it, an optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for 2 ad-free hours. It is never shown automatically. Older versions show no rewarded ads.
+- An optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for 2 ad-free hours. It is never shown automatically.
+
+Older versions show fewer kinds of ads.
 
 Ads are limited to content suitable for general audiences.
 
@@ -147,9 +161,13 @@ When the App's main screen opens, it asks Google's User Messaging Platform wheth
 
 If you refuse consent to personalised advertising, ads are either non-personalised (limited) or not shown at all, depending on your choices.
 
-Where your region requires it, you can change your choices at any time with **Ad privacy choices** in the main screen's menu or on the App's "Privacy and permissions" screen. This item appears only where consent applies to you. Opening the form clears the loaded native ad, and the App re-reads your choice as soon as you close it. You can also reset or delete your Advertising ID in your device settings.
+Where your region requires it, you can change your choices at any time with **Ad privacy choices** in the main screen's menu or on the App's "Privacy and permissions" screen. This item appears only where consent applies to you. Opening the form clears the loaded ads, and the App re-reads your choice as soon as you close it. You can also reset or delete your Advertising ID in your device settings.
 
-The consent tool also records US state privacy choices; the App passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize).
+The consent tool also records US state privacy choices. When such a choice is stored, the App passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (as Limited Data Use).
+
+BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US state privacy choice as a yes/no flag each time the App checks your consent and again after you change your choices. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes.
+
+Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case it is "no". The App also tells Yandex that you are not to be treated as a child user, because the App is not directed at children.
 
 If Remove Ads is active, the App does not run the consent check, does not start Google's advertising software (it remains part of the App's code) and makes no advertising requests. If you buy or restore Remove Ads while the App is open, loaded ads are removed and no further ad requests are made.
 
