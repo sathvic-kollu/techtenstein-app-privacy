@@ -16,7 +16,7 @@ The app is also listed in some regions and languages as "Deepscan: Hidden Photo 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
 - Scanning happens on your device: the app never uploads or sends the files it scans; it copies a file only when you choose to restore it.
 - No location: the app does not request location permission.
-- Ads: the app shows ads from Google AdMob and the eight mediation partners listed below, subject to your consent choices.
+- Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
 - No analytics or crash-reporting service is built into the app.
 
 ## Files on your device
@@ -36,15 +36,15 @@ The free version of the app shows ads (banner, native, interstitial, app-open an
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
 - Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
 - BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
-- VK Ads / myTarget (operated by VK) — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
+- VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your files or file names.
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your files or file names.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices. Where it applies to you, you can review or change your choices at any time with Privacy choices in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
 Yandex Mobile Ads also receives your consent choice. On every launch, and again after you change your choices, the app passes Yandex a single yes/no consent flag. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case, for example when your US privacy choice cannot be read or before this launch's consent check finishes, it is "no". The app also tells Yandex that you are not to be treated as a child user, because the app is not directed at children.
 
-BIGO Ads and VK Ads / myTarget also receive your US state privacy choice. On every launch, and again after you change your choices, the app passes each of them a yes/no flag. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes. Where the GDPR or UK GDPR applies, your answers in Google's consent form (UMP) reach all eight partners through the consent signals that the form stores and AdMob passes on.
+BIGO Ads and, in the Google Play version, VK Ads / myTarget also receive your US state privacy choice. On every launch, and again after you change your choices, the app passes them a yes/no flag. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes. Where the GDPR or UK GDPR applies, your answers in Google's consent form (UMP) reach the ad partners through the consent signals that the form stores and AdMob passes on.
 
 ## Analytics and crash reports
 
