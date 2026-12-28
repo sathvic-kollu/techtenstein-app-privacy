@@ -1,6 +1,6 @@
 # Privacy Policy — GPS Map Camera: Timestamp
 
-Effective date: December 26, 2026  
+Effective date: December 28, 2026  
 App: GPS Map Camera: Timestamp  
 Name on your device: GPS Map Camera TimeStamp  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -13,23 +13,26 @@ This policy explains what information the GPS Map Camera: Timestamp app ("the ap
 
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
 - Photos and videos are saved on your device only; the app does not upload them.
-- Location is used, with your permission and only while the app is open, to stamp it on your photos; the app never gives your device location to ad partners.
+- Location is optional: the camera works without it. With your permission, and only while the app is open, location is used to stamp your photos.
+- Location and ads: if you allow location, ad partners such as InMobi may also receive it to show more relevant ads (see Advertising and consent).
+- The app contains no map: it does not include the Google Maps SDK and shows no map image on the stamp.
 - Ads: the app shows ads from Google AdMob and the five mediation partners listed below, subject to your consent choices.
 - No analytics or crash-reporting service is built into the app.
 
 ## Camera, photos and videos
 
-The app uses your camera to take photos and record videos with a location, date, time and weather stamp. The microphone is used only to record sound into videos you take. Photos and videos are saved on your device only. The stamp is drawn onto the photo or video itself and can include your coordinates, address, date, time and weather; anyone you share the picture with can see it. Storage and media permissions are used to save and show your own photos and videos in the app.
+The app uses your camera to take photos and record videos with a location, date, time and weather stamp. The microphone is used only to record sound into videos you take. Photos and videos are saved on your device only. The stamp is drawn onto the photo or video itself and can include your coordinates, address, date, time and weather; anyone you share the picture with can see it. The app does not ask for Android's photo and video (media) permissions. To edit an existing photo you pick it with the Android system photo picker, which gives the app only the photo you choose. On Android 10 to 12 the app asks for storage read access to list the photos and videos it saved, and on Android 10 also for storage write access to save them; newer Android versions need neither.
 
-## Location, address, weather and map
+## Location, address and weather
 
-With your permission, the app reads your precise or approximate location while it is open (no background location) to stamp it on photos.
+Location is optional. The camera needs only the camera permission (and the microphone for videos). If you allow location, the app reads your precise or approximate location while it is open (no background location) to stamp it on photos. If you refuse, the stamp says "Location off".
 
-- Address: your coordinates are converted to an address by the Android Geocoder service provided by your device (Google Play services).
-- Weather: your latitude and longitude are sent over HTTPS to OpenWeatherMap (OpenWeather Ltd.), which returns the current weather ([privacy policy](https://openweather.co.uk/privacy-policy)).
-- Map: the small map is drawn with the Google Maps SDK for Android; to load it, Google receives your location, IP address and device information ([Google Privacy Policy](https://policies.google.com/privacy)).
+- Position: the app asks for a fresh position from Google Play services (fused location provider) or, if that is not available, from Android's own location service. If no fresh position is available, it may use the device's most recent known position and shows its age on the stamp; if there is none, the stamp says "Location unavailable".
+- Manual place: in GPS Tools you can search for a place by name instead. The name you type is converted to coordinates by the Android Geocoder, saved in the app on your device as a manual place, and marked "manual" on the stamp.
+- Address: your coordinates are converted to an address by the Android Geocoder service provided by your device (Google Play services). Without an internet connection the stamp shows coordinates only.
+- Weather: only when the app has a position, your latitude and longitude are sent over HTTPS to OpenWeatherMap (OpenWeather Ltd.), which returns the current weather ([privacy policy](https://openweather.co.uk/privacy-policy)). Without a position, no weather is requested.
 
-We do not store your location on any server. The app's settings and whether you bought Remove Ads are kept in its private storage, and the app turns off Android cloud backup of its data.
+Techtenstein does not store your location on any server. The app's settings, your saved manual places and whether you bought Remove Ads are kept in its private storage, and the app turns off Android cloud backup of its data.
 
 ## Advertising and consent
 
@@ -41,7 +44,7 @@ The free version of the app shows ads (banner, native, interstitial, app-open an
 - Pangle (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). The app does not pass your GPS location, photos or videos to them.
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). If you allow location, ad partner software in the app, in particular InMobi, may also receive your device's location (precise or approximate, depending on what you allow) while the app is open, to show more relevant ads. If you don't allow location, or turn the permission off in Android Settings, they can't get your device's location. The app does not give them your photos or videos.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app does not request ads until that check is complete. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy choices in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
@@ -67,7 +70,7 @@ Techtenstein does not sell your personal information for money. Where personalis
 
 ## Your rights and deleting your data
 
-Uninstalling the app, or clearing its storage in Android Settings, removes its settings and purchase status. Photos and videos you saved to shared folders stay until you delete them.
+Uninstalling the app, or clearing its storage in Android Settings, removes its settings, saved manual places and purchase status. Photos and videos you saved to shared folders stay until you delete them.
 
 Depending on where you live (for example under the GDPR, UK GDPR, US state privacy laws or India's Digital Personal Data Protection Act), you may have rights to access, correct or delete personal data, to object to or restrict processing, to opt out of the sale or sharing of personal information for targeted advertising, and to withdraw consent. Use Privacy choices in the app for ad consent and email [contact@techtenstein.com](mailto:contact@techtenstein.com) for any other request, including deletion. For data held by Google, an ad partner or Samsung, you can also contact that company directly. You may complain to your local data protection authority.
 
