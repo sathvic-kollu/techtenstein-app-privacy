@@ -15,7 +15,7 @@ This policy explains what information the Video Compressor & Photo Size app ("th
 - Your videos and photos are compressed on your device. The app does not upload them.
 - No location: the app does not request location permission.
 - Ads: the free version shows ads from Google AdMob and the partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
-- No analytics or crash-reporting service is built into the app.
+- No analytics or crash-reporting service of its own is built into the app (no Firebase). The ad software includes analytics components: Yandex AppMetrica (both versions) and MyTracker (Google Play version only); see "Advertising and consent".
 
 ## Your videos and photos
 
@@ -42,11 +42,11 @@ The free version of the app shows ads (banner, native, interstitial, app-open an
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
 - Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
-- Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- Yandex Mobile Ads (Yandex), including its Yandex AppMetrica analytics component (both versions) — [privacy policy](https://yandex.com/legal/confidential/en/)
 - BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
 - VK Ads / myTarget (operated by VK; Google Play version only) — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners receive your device's advertising ID, your IP address and device information. They also collect approximate location estimated from the IP address, app and ad interactions, and diagnostics. They use this data to show, personalise and measure ads and to prevent fraud. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses this data](https://policies.google.com/technologies/partner-sites).
+Google and these ad partners receive your device's advertising ID, your IP address and device information. They also collect approximate location estimated from the IP address, app and ad interactions, and diagnostics. They use this data to show, personalise and measure ads and to prevent fraud. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. In both versions, Yandex Mobile Ads includes Yandex AppMetrica, Yandex's analytics component, which likewise collects diagnostics, crash and app performance data (such as your Android version and device information) for Yandex's analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses this data](https://policies.google.com/technologies/partner-sites).
 
 The app does not have location permission, so ad partners cannot read your device's location through the app. The app does not give ad partners your videos, photos or file names.
 
@@ -60,7 +60,7 @@ Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is
 
 ## Analytics and crash reports
 
-The app contains no analytics or crash-reporting service of its own (no Firebase).
+The app contains no analytics or crash-reporting service of its own (no Firebase), and Techtenstein receives no analytics or crash reports from the app. The ad software includes analytics components run by the ad partners: Yandex AppMetrica (in Yandex Mobile Ads, both versions) and MyTracker (in VK Ads / myTarget, Google Play version only). They collect the data described in "Advertising and consent" for those companies' own analytics and fraud prevention.
 
 ## Compressor Pro purchase
 
