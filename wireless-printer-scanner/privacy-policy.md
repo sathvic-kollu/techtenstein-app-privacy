@@ -15,7 +15,7 @@ This policy explains what information the Wireless Printer & PDF Scanner app ("t
 - Your documents stay with you: files, photos and scans are processed on your device and sent only to the printer you choose.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
-- No analytics or crash-reporting service is built into the app.
+- No analytics or crash-reporting service of its own is built into the app (no Firebase). The ad software includes analytics components: Yandex AppMetrica (both versions) and MyTracker (Google Play version only); see "Advertising and consent".
 
 ## Printing, scanning and web pages
 
@@ -23,7 +23,9 @@ You choose the files, photos or documents to print or scan. The app processes th
 
 If you open a web page or web service (for example webmail) in the app to print it, the page is loaded directly from that website, which receives the usual web request data (such as your IP address) and anything you sign in with, under its own policy. The app does not send your browsing to Techtenstein.
 
-Cropped photos and scans, your settings, any ad-free time you earned, website data such as cookies from pages you open in the app, and whether you bought Remove Ads are stored in the app's own storage on your device. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account; the Remove Ads status is left out.
+Cropped photos and scans, your settings, any ad-free time you earned, website data such as cookies from pages you open in the app, and whether you bought Remove Ads are stored in the app's own storage on your device. Documents and files you pick for printing are copied to the app's temporary cache folder on your device so they can be printed; they are not uploaded. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account; the Remove Ads status is left out.
+
+In the Samsung Galaxy Store version, the advertising software (Yandex Mobile Ads, through Yandex AppMetrica) adds Android's permission to ask Google Play for the install referrer (which store page or link led to the install). The app itself never reads it. The Google Play version removes this permission.
 
 ## Advertising and consent
 
@@ -34,11 +36,11 @@ The free version of the app shows ads (banner, interstitial, app-open and reward
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
 - Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
-- Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- Yandex Mobile Ads (Yandex), including its Yandex AppMetrica analytics component (both versions) — [privacy policy](https://yandex.com/legal/confidential/en/)
 - BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
 - VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your documents, scans or print jobs.
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. In both versions, Yandex Mobile Ads includes Yandex AppMetrica, Yandex's analytics component, which likewise collects diagnostics, crash and app performance data (such as your Android version and device information) for Yandex's analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your documents, scans or print jobs.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app requests ads only when UMP says your choices allow it; on your first launch that is after the consent check has finished. UMP also records US state privacy choices; the app passes your US choice to the partners that need it set directly (Pangle, Unity Ads and Liftoff Monetize). Where it applies to you, you can review or change your choices at any time with Privacy options (ads) in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
@@ -48,7 +50,7 @@ Yandex Mobile Ads also receives your consent choice. On every launch, and again 
 
 ## Analytics and crash reports
 
-The app contains no analytics or crash-reporting service of its own (no Firebase).
+The app contains no analytics or crash-reporting service of its own (no Firebase), and Techtenstein receives no analytics or crash reports from the app. The ad software includes analytics components run by the ad partners: Yandex AppMetrica (in Yandex Mobile Ads, both versions) and MyTracker (in VK Ads / myTarget, Google Play version only). They collect the data described in "Advertising and consent" for those companies' own analytics and fraud prevention.
 
 ## Remove Ads purchase
 
