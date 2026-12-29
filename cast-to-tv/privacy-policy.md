@@ -32,7 +32,7 @@ When you use Google Cast (Chromecast) devices, the Google Cast SDK in Google Pla
 
 The app stores on your device only: your settings (for example dark mode), the onboarding state, your recently played list and favourites (file names and paths on your device), website data such as cookies from the in-app browser, and whether you bought Remove Ads. Photos and videos you pick for casting may be copied into the app's private cache so they can be served to the TV. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account.
 
-Settings > Clear My Data in the app erases your settings, recently played list and favourites, but not website data from the in-app browser. Clearing the app's storage in Android Settings, or uninstalling the app, removes everything the app stored on your device, including that website data and the cache. The app never deletes your original media files.
+Settings > Clear My Data in the app erases your settings, recently played list and favourites, but not website data from the in-app browser. It also resets the welcome screens and the saved Remove Ads answer; the app asks the store again whether you own Remove Ads. Clearing the app's storage in Android Settings, or uninstalling the app, removes everything the app stored on your device, including that website data and the cache. The app never deletes your original media files.
 
 ## Advertising and consent
 
