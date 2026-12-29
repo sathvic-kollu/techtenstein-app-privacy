@@ -104,7 +104,9 @@ Each service below processes data under its own privacy policy.
 
 - **Samsung In-App Purchase** (Samsung Electronics, Galaxy Store version) processes the Remove Ads purchase. [Samsung Privacy Policy](https://www.samsung.com/global/privacy/)
 
-- **Google Play in-app updates** (Google LLC, Google Play version): the App asks Google Play whether a required update is available and, if so, shows Google Play's update screen. The Samsung Galaxy Store version can check a version file instead, but no file address is set in this version, so it makes no update-check request.
+- **Google Play in-app updates** (Google LLC, Google Play version): the App asks Google Play whether a required update is available and, if so, shows Google Play's update screen.
+
+- **GitHub Pages** (GitHub, Inc.): to find out whether an update is required, the Samsung Galaxy Store version of the App downloads a small version file from sathvic-kollu.github.io. GitHub receives your IP address and basic request data, as with any web request; no other data is sent. If a required update is available, the App asks you to update. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 ## 7. Advertising and Your Consent
 
