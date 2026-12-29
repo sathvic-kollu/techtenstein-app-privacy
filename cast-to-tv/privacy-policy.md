@@ -14,7 +14,7 @@ This policy explains what information the Cast to TV app ("the app") uses, why, 
 - Your media stays with you: photos, videos and music you choose are sent only from your phone to the TV or cast device you pick on your own Wi-Fi network.
 - No location: the app does not request location permission and does not read GPS location.
 - Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version). They can collect device and advertising data, subject to your consent choices.
-- No analytics or crash-reporting service is built into the app.
+- No analytics or crash-reporting service of its own is built into the app (no Firebase). The ad software includes analytics components: Yandex AppMetrica (both versions) and MyTracker (Google Play version only); see "Advertising and consent".
 
 ## Your media and casting
 
@@ -43,11 +43,11 @@ The app shows banner, native, interstitial and app-open ads through Google AdMob
 - Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
-- Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- Yandex Mobile Ads (Yandex), including its Yandex AppMetrica analytics component (both versions) — [privacy policy](https://yandex.com/legal/confidential/en/)
 - BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
 - VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. In both versions, Yandex Mobile Ads includes Yandex AppMetrica, Yandex's analytics component, which likewise collects diagnostics, crash and app performance data (such as your Android version and device information) for Yandex's analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland) and records US state privacy choices. The app passes your US choice to Pangle, Unity and Liftoff. You can review or change your choices at any time in the app under Settings > Privacy choices (shown where it applies). You can also reset or delete your advertising ID in Android Settings.
 
