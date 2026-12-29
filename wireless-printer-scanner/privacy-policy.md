@@ -25,7 +25,7 @@ If you open a web page or web service (for example webmail) in the app to print 
 
 Cropped photos and scans, your settings, any ad-free time you earned, website data such as cookies from pages you open in the app, and whether you bought Remove Ads are stored in the app's own storage on your device. Documents and files you pick for printing are copied to the app's temporary cache folder on your device so they can be printed; they are not uploaded. If Android backup is turned on for your device, Android may include this data in your device backup under your Google account; the Remove Ads status is left out.
 
-In the Samsung Galaxy Store version, the advertising software (Yandex Mobile Ads, through Yandex AppMetrica) adds Android's permission to ask Google Play for the install referrer (which store page or link led to the install). The app itself never reads it. The Google Play version removes this permission.
+The Samsung Galaxy Store version keeps Android's permission to ask Google Play for the install referrer (which store page or link led to the install); it comes with the advertising software, and the app itself never reads it. The Google Play version removes this permission.
 
 ## Advertising and consent
 
