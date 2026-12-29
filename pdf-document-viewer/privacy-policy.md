@@ -1,6 +1,6 @@
 # Privacy Policy — PDF & Office Document Viewer
 
-Effective date: December 28, 2026  
+Effective date: December 29, 2026  
 App: PDF & Office Document Viewer  
 Name on your device: PDF Document Viewer and Reader  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -14,7 +14,7 @@ This policy explains what information the PDF & Office Document Viewer app ("the
 - No account: the app has no sign-up or sign-in, and Techtenstein runs no server that receives your data from the app.
 - Your documents stay on your device: PDFs, Word, Excel, PowerPoint, text and image files are opened, edited and converted on your device. The app never uploads them. A document leaves your device only when you choose to share or print it.
 - No location: the app does not request location permission.
-- Ads: the app shows ads from Google AdMob and the six mediation partners listed below, subject to your consent choices.
+- Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
 - Some versions of the app use Google Firebase Remote Config and Google Analytics for Firebase, described below. The app contains no crash-reporting service.
 
 ## Documents and files on your device
@@ -25,7 +25,7 @@ When you open a document from another app (for example "Open with" in a file man
 
 The tools (merge, split, compress, lock or unlock with a password, images to PDF, and saving pages as images) run on your device. Their results are saved in Documents/AllPdf on your device (in the Compressed, Merged, Split, Image2Pdf, Images and Lock folders). Passwords you type to lock or unlock a PDF are used on your device only. For images to PDF, you choose pictures from your device's photo library inside the app; they are not uploaded.
 
-When you share a document or image, Android sends it to the app you choose, which handles it under its own policy. When you print, the document goes to the print service you choose.
+When you share a document or image, Android sends it to the app you choose, which handles it under its own policy. When you share a page you saved as an image, the app also adds a copy of it to your gallery; that copy stays until you delete it. When you print, the document goes to the print service you choose.
 
 The app keeps a list of recently opened and starred documents (their file paths) and the last page you read, in its private storage on your device.
 
@@ -38,15 +38,19 @@ The free version of the app shows ads (banner, native, interstitial and app-open
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://advertising.inmobi.com/privacy-policy)
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.ai/privacy-policy/)
-- Pangle (ByteDance) — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
+- Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
 - Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
+- VK Ads / myTarget (operated by VK), in the Google Play version of the app only — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your documents or file names.
+Google and these ad partners can collect and share your IP address, approximate location inferred from the IP address, device information, your device's advertising ID, and app and ad interactions and diagnostics, for showing, personalising and measuring ads and for fraud prevention. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). They do not receive your documents or file names.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland), and the app requests ads only when UMP says your choices allow it; on your first launch that is after the consent check has finished. UMP also records US state privacy choices. Where it applies to you, you can review or change your choices at any time with Privacy options in the app (Settings, shown where it applies). You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ad requests.
 
 The app also passes your US state privacy choice to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network, before the ads SDK starts and again after you change your choices. When you have opted out of the sale or sharing of your personal information, or when the stored choice cannot be read correctly, the app tells them you have opted out (for Meta, by turning on Limited Data Use). When no US privacy choice is stored, the app does not set one on your behalf. The app does not set a separate US privacy flag for InMobi.
+
+BIGO Ads and, in the Google Play version, VK Ads / myTarget also receive your US state privacy choice. On every launch, and again after you change your choices, the app passes them a yes/no flag. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes. Where the GDPR or UK GDPR applies, your answers in Google's consent form (UMP) reach the ad partners through the consent signals that the form stores and AdMob passes on.
 
 Yandex Mobile Ads also receives your consent choice. On every launch, and again after you change your choices, the app passes Yandex a single yes/no consent flag. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case, for example when your US privacy choice cannot be read or before this launch's consent check finishes, it is "no". The app also tells Yandex that you are not to be treated as a child user, because the app is not directed at children. The app does not pass your location to Yandex.
 
@@ -67,7 +71,7 @@ You can buy an optional one-time "Remove Ads" item. On Google Play the purchase 
 
 ## Updates
 
-On Galaxy Store, to find out whether an update is required, the app downloads a small version file from GitHub Pages (https://sathvic-kollu.github.io/app-min-versions/com.pdfviewer.documentreader.json). GitHub receives your IP address and basic request data, as with any web request; no personal data is sent. On Google Play the app uses Google Play's in-app update feature, which Google provides under its own policy.
+On Galaxy Store, to find out whether an update is required, the app downloads a small version file from GitHub Pages (https://sathvic-kollu.github.io/app-min-versions/com.pdfviewer.documentreader.json). GitHub receives your IP address and basic request data, as with any web request. On Google Play the app uses Google Play's in-app update and in-app review features, which Google provides under its own policy.
 
 ## Data kept on your device
 
