@@ -15,7 +15,7 @@ This policy explains what information the Fake Call & Screen Privacy app ("the a
 - A contact you pick for a fake call is used on your device. The app does not upload it. The app does not read your photos or videos.
 - No location: the app does not request location permission.
 - Ads: the app shows ads from Google AdMob and the mediation partners listed below (eight in the Google Play version, seven in the Samsung Galaxy Store version), subject to your consent choices.
-- No analytics or crash-reporting service is built into the app.
+- No analytics or crash-reporting service of its own is built into the app (no Firebase). The ad software includes analytics components: Yandex AppMetrica (both versions) and MyTracker (Google Play version only); see "Advertising and consent".
 
 ## Fake calls, screen privacy and permissions
 
@@ -25,6 +25,7 @@ This policy explains what information the Fake Call & Screen Privacy app ("the a
 - Vibration: short feedback when you drag the floating button to the bin.
 - Foreground service: listed in the app, but this version starts no such service.
 - Internet and network state: used for ads, the consent form, purchases and updates.
+- Advertising ID and Android ad attribution and topics (Privacy Sandbox): added by the Google Mobile Ads software and used only for ads as described in "Advertising and consent". They follow your consent choices and your device's settings.
 
 If you choose an app to open, the app reads the list of apps with a launcher icon on your device and keeps only your choice. The app does not upload this list. The pictures in Gallery mode are part of the app; it does not read your photos or videos.
 
@@ -32,22 +33,22 @@ The app keeps these in its private storage on your device: the contact you picke
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, interstitial, app-open and rewarded ads) through Google AdMob. AdMob may also fill ads through these partners included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
+The free version of the app shows ads (banner, interstitial, app-open, rewarded and rewarded interstitial ads) through Google AdMob. AdMob may also fill ads through these partners included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
 - Liftoff Monetize (Vungle) — [privacy policy](https://liftoff.io/privacy-policy/)
 - Pangle (ByteDance), including the TikTok Business SDK that Pangle bundles — [privacy policy](https://www.pangleglobal.com/privacy/enduser-en)
 - Unity Ads (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
-- Yandex Mobile Ads (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- Yandex Mobile Ads (Yandex), including its Yandex AppMetrica analytics component (both versions) — [privacy policy](https://yandex.com/legal/confidential/en/)
 - BIGO Ads (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
 - VK Ads / myTarget (operated by VK; Google Play version only) — [privacy policy](https://legal.vk.com/documents/privacy_policy_mytarget)
 
-Google and these ad partners receive your device's advertising ID, your IP address and device information. They also collect approximate location estimated from the IP address, app and ad interactions, and diagnostics. They use this data to show, personalise and measure ads and to prevent fraud. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+Google and these ad partners receive your device's advertising ID, your IP address and device information. They also collect approximate location estimated from the IP address, app and ad interactions, and diagnostics. They use this data to show, personalise and measure ads and to prevent fraud. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also collects diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. In both versions, Yandex Mobile Ads includes Yandex AppMetrica, Yandex's analytics component, which likewise collects diagnostics, crash and app performance data (such as your Android version and device information) for Yandex's analytics and fraud prevention. According to Unity, its Unity Ads SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality). See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
 The app does not have location permission, so ad partners cannot read your device's location through the app. The app does not give ad partners your contacts or fake call details.
 
-A rewarded ad starts only if you choose to watch it for two hours without other ads.
+A rewarded ad starts only if you choose to watch it for two hours without other ads. After you pick an app in Select an App, the app may offer a rewarded interstitial ad for the same reward, at most once every six hours; a message states the reward first and you can choose "No thanks" to skip it.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland). The app requests ads only when UMP says that your choices allow it. On each launch this happens only after the consent check has ended. Your answers reach the ad partners through the consent signals that the form stores and AdMob passes on. UMP also records US state privacy choices. When such a choice is stored, the app passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (as Limited Data Use). Where it applies to you, you can review or change your choices at any time with Privacy options in the main menu. You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ads.
 
@@ -57,7 +58,7 @@ Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is
 
 ## Analytics and crash reports
 
-The app contains no analytics or crash-reporting service of its own (no Firebase).
+The app contains no analytics or crash-reporting service of its own (no Firebase), and Techtenstein receives no analytics or crash reports from the app. The ad software includes analytics components run by the ad partners: Yandex AppMetrica (in Yandex Mobile Ads, both versions) and MyTracker (in VK Ads / myTarget, Google Play version only). They collect the data described in "Advertising and consent" for those companies' own analytics and fraud prevention.
 
 ## Remove Ads purchase
 

@@ -49,7 +49,7 @@ The free version of the App shows ads from Google AdMob, which may fill them thr
 
 - **IP address and approximate location:** a city- or region-level location may be derived from your IP address. The App has no location permission and never uses precise location.
 
-- **Ad interactions and diagnostics:** ad impressions and clicks, and the advertising software's own crash logs and performance data. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also uses diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention.
+- **Ad interactions and diagnostics:** ad impressions and clicks, and the advertising software's own crash logs and performance data. In the Google Play version, VK Ads / myTarget, through the MyTracker component built into its SDK, also uses diagnostics and app performance data (such as your Android version, screen type and device information) for analytics and fraud prevention. In both versions, Yandex Mobile Ads includes Yandex AppMetrica, Yandex's analytics component, which likewise uses diagnostics, crash and app performance data (such as your Android version and device information) for Yandex's analytics and fraud prevention.
 
 - **Unity Ads:** according to Unity, its SDK also collects and shares purchase history (for advertising and analytics), app usage times (for advertising, analytics and fraud prevention) and personal identifiers (for app functionality).
 
@@ -133,7 +133,7 @@ Each service below processes data under its own privacy policy.
 
 - **Unity Ads** (Unity Technologies) — [privacy policy](https://unity.com/legal/privacy-policy)
 
-- **Yandex Mobile Ads** (Yandex) — [privacy policy](https://yandex.com/legal/confidential/en/)
+- **Yandex Mobile Ads** (Yandex), including its Yandex AppMetrica analytics component (both versions) — [privacy policy](https://yandex.com/legal/confidential/en/)
 
 - **BIGO Ads** (operated by Empathy Technology Pte. Ltd. (BIGO Ads)) — [privacy policy](https://www.bigoads.com/privacy)
 
@@ -171,7 +171,7 @@ Where your region requires it, you can change your choices at any time with **Ad
 
 The consent tool also records US state privacy choices. When such a choice is stored, the App passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (as Limited Data Use).
 
-BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US state privacy choice as a yes/no flag each time the App checks your consent and again after you change your choices. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes.
+BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US state privacy choice as a yes/no flag each time the App checks your consent and again after you change your choices. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, when the consent check does not allow ads to be requested, or before this launch's consent check finishes.
 
 Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case it is "no". The App also tells Yandex that you are not to be treated as a child user, because the App is not directed at children.
 
