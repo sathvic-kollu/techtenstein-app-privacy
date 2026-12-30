@@ -126,7 +126,7 @@ Google's User Messaging Platform (UMP) asks for your consent where the law requi
 
 Where your region requires it, you can review or change your choices at any time with **Privacy options** in the home screen's Settings. This item appears only where consent applies to you. If your new choices no longer allow ads, the App removes the ads it has loaded and stops requesting them. You can also reset or delete your Advertising ID in Android Settings.
 
-UMP also records US state privacy choices. When such a choice is stored, the App passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (as Limited Data Use) before Google's advertising software starts and again after you change your choices. A stored choice that cannot be read is treated as an opt-out. When you have opted out, each ad request also asks Google to apply restricted data processing.
+UMP also records US state privacy choices. When such a choice is stored, the App passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (as Limited Data Use) before Google's advertising software starts and again after you change your choices. If the stored choice cannot be read, nothing is set for these four partners; a stored choice that is malformed is treated as an opt-out. When you have opted out, each ad request also asks Google to apply restricted data processing.
 
 BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US state privacy choice as a yes/no flag on every launch and again after you change your choices. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or before this launch's consent check finishes.
 
@@ -144,7 +144,7 @@ If Remove Ads is active, the App does not start Google's advertising software (i
 
 - **Internet and network state:** used to check that you are online and for ads, the consent form, the store purchase and the update check (sections 3 and 5 to 7). The Wi-Fi state permission is also listed; the App's own code does not use it, and the ad software may use it to check the connection.
 
-- **Advertising ID** and **Android ad attribution and topics (Privacy Sandbox):** added by the Google Mobile Ads software and used as described in sections 1.2 and 7. They follow your consent and your device's settings.
+- **Advertising ID** and **Android ad attribution and topics (Privacy Sandbox):** declared in the App's manifest for the Google Mobile Ads software and used as described in sections 1.2 and 7. They follow your consent and your device's settings.
 
 - **Store billing:** used for the Remove Ads purchase (section 5).
 

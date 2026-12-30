@@ -3,7 +3,7 @@
 **Effective date:** 29 December 2026  
 **Last updated:** 29 December 2026
 
-This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **DocScan**, handles information when you use the mobile application DocScan (package com.pdfscanner.documents, the "App"), on Google Play and Samsung Galaxy Store.
+This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **DocScan**, handles information when you use the mobile application DocScan (package com.pdfscanner.documents, the "App"), on Google Play and Samsung Galaxy Store. The Google Play version of the App is also the version distributed through other Android app stores (such as those of vivo, OPPO and Xiaomi).
 
 The App scans documents with your camera or from pictures you pick, crops and enhances them, recognises their text (OCR) on your device, and turns them into images, text files or PDF files that you can share. This policy explains what the App stores, which Android access it uses and why, and what third-party services receive.
 
@@ -139,7 +139,7 @@ Each service below processes data under its own privacy policy.
 
 - **Google Play services** (Google LLC, Google Play version): in-app updates, the in-app review window (section 2.7) and the install referrer (section 2.5). [Google Privacy Policy](https://policies.google.com/privacy)
 
-- **GitHub** (GitHub, Inc.): extra OCR language files are downloaded from github.com (section 2.3). To find out whether an update is required, the Samsung Galaxy Store version also downloads a small version file from GitHub Pages (sathvic-kollu.github.io). GitHub receives your IP address and basic request data, as with any web request; no other data is sent. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- **GitHub** (GitHub, Inc.): extra OCR language files are downloaded from github.com (section 2.3). To find out whether an update is required, the Samsung Galaxy Store version also downloads a small version file from GitHub Pages (sathvic-kollu.github.io) each time it starts and when you return to its main screen. GitHub receives your IP address and basic request data, as with any web request; no other data is sent. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 - **Your WebDAV server** (optional, section 3) is chosen and run by you or your provider, not by us.
 
@@ -165,7 +165,7 @@ If you refuse consent to personalised advertising, ads are either non-personalis
 
 Where your region requires it, you can change your choices at any time with **Privacy options** in Settings. This item appears only where consent applies to you. When you close the form, the App applies your new choice at once and removes loaded ads if ads are no longer allowed. You can also reset or delete your Advertising ID in your device settings.
 
-The consent tool also records US state privacy choices. When such a choice is stored, the App passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (an opt-out reaches Meta as Limited Data Use). If no US choice is stored, the App sends these four nothing.
+The consent tool also records US state privacy choices. When such a choice is stored, the App passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (an opt-out reaches Meta as Limited Data Use). If no US choice is stored, the App sends these four nothing; if a stored choice cannot be read, it tells them you opted out.
 
 BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US state privacy choice as a yes/no flag each time the App checks your consent at launch, before Google's advertising software starts, and again after you change your choices. It is "no" when you have opted out of the sale or sharing of your personal information under US state privacy laws, when your choice cannot be read, or until this launch's consent check has finished successfully.
 
