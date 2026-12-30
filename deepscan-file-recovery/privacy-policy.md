@@ -1,6 +1,6 @@
 # Privacy Policy — Deepscan File & Photo Recovery
 
-Effective date: December 29, 2026  
+Effective date: December 30, 2026  
 App: Deepscan File & Photo Recovery  
 Name on your device: DeepScan File Recovery  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -27,7 +27,7 @@ On Android 13 and later the app may ask for notification permission for optional
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, native, interstitial, app-open and rewarded ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads through Google AdMob. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. AdMob may also fill ads through these mediation partners included in the app:
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)

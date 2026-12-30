@@ -1,7 +1,7 @@
 # Privacy Policy — Dual Camera : Front Back Video
 
-**Effective date:** 29 December 2026  
-**Last updated:** 29 December 2026
+**Effective date:** 30 December 2026  
+**Last updated:** 30 December 2026
 
 This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **Dual Camera : Front Back Video**, handles information when you use the mobile application Dual Camera : Front Back Video (package com.vlog.dualcamera, the "App"). On your device the App's name is shown as "Vlog Camera: Dual Side Record". This policy applies to the versions of the App distributed on Google Play and on Samsung Galaxy Store, from version 1.6.
 
@@ -110,17 +110,19 @@ Each service below processes data under its own privacy policy.
 
 ## 7. Advertising and Your Consent
 
-The free version of the App is supported by advertising, shown only on the App's own screens:
+The free version of the App is supported by advertising, shown only on the App's own screens. The App may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads.
 
 - One native ad, marked as an ad, on the home screen and on the layout picker.
 
 - A banner ad on the camera screens, the My Files screen and the video preview screen.
 
-- An interstitial (full-screen) ad may appear right after a photo or video is saved, before its preview opens: at most once every 2 minutes, never within 1 minute of another full-screen ad, and never for the first save in your first session.
+- An interstitial (full-screen) ad may appear right after a photo or video is saved, before its preview opens.
 
-- An app-open (full-screen) ad may appear behind the start screen when you open the App, or when you come back to the home screen, layout picker or My Files after at least one minute away: at most once in 30 minutes for returns, never in your first session, never on a camera or preview screen, and never right after you come back from a step the App opened (such as sharing, deleting, rating, the store or Android Settings).
+- An app-open (full-screen) ad may appear behind the start screen when you open the App, or when you come back to the home screen, layout picker or My Files: never on a camera or preview screen, and never right after you come back from a step the App opened (such as sharing, deleting, rating, the store or Android Settings).
 
-- An optional rewarded ad from the icon on the home screen: only if you tap it and confirm, you watch a short ad for one ad-free hour, at most 3 times a day. It is never shown automatically.
+- An optional rewarded ad from the icon on the home screen: only if you tap it and confirm, you watch a short ad for a reward described in the App before you watch. It is never shown automatically.
+
+- A rewarded interstitial (full-screen) ad may be offered: the reward is described in the App first, and you can skip the ad.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the European Economic Area, the United Kingdom and Switzerland). The App checks this each time it starts. The App requests ads only when UMP says that your choices allow it, and Google's advertising software is started only then; on your first use, no ad is requested until the consent check (and, where required, the form) is complete. Your answers reach the ad partners through the consent signals that the form stores and AdMob passes on. If you refuse consent to personalised advertising, ads are either non-personalised (limited) or not shown at all, depending on your choices.
 
@@ -134,7 +136,7 @@ Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is
 
 In the Google Play version, the App gives MyTracker no tracker key and asks it not to track purchases or location.
 
-If Remove Ads is active, the App does not start Google's advertising software (it remains part of the App's code) and makes no advertising requests. If you buy or restore Remove Ads while the App is open, loaded ads are removed and no further ad requests are made. During an ad-free hour you earned, the App also makes no ad requests.
+If Remove Ads is active, the App does not start Google's advertising software (it remains part of the App's code) and makes no advertising requests. If you buy or restore Remove Ads while the App is open, loaded ads are removed and no further ad requests are made. While a reward you earned lasts, some or all ads may be hidden, as described in the App.
 
 ## 8. Permissions the App Requests
 

@@ -1,6 +1,6 @@
 # Privacy Policy — PDF & Office Document Viewer
 
-Effective date: December 29, 2026  
+Effective date: December 30, 2026  
 App: PDF & Office Document Viewer  
 Name on your device: PDF Document Viewer and Reader  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -33,7 +33,7 @@ The app does not ask for camera, microphone, contacts or location permission. An
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, native, interstitial and app-open ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads through Google AdMob. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. AdMob may also fill ads through these mediation partners included in the app:
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://advertising.inmobi.com/privacy-policy)

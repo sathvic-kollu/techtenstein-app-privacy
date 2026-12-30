@@ -1,6 +1,6 @@
 # Soledger Privacy Policy
 
-**Last updated:** 29 December 2026
+**Last updated:** 30 December 2026
 
 Soledger ("the App", "we", "us", "our") is a finance and bookkeeping application for self-employed people and freelancers, published by TechTenStein Services Pvt Ltd, a company registered in India. The App helps you track mileage, capture receipts, record income and expenses, manage clients and invoices, and estimate taxes. This Privacy Policy explains what information the App and its third-party components handle, how that information is used, and the choices you have. It applies to the App on Google Play, on Samsung Galaxy Store and on the App Store. The App is local-first: there are no user accounts and no sign-in, and the financial records you enter are stored on your device and are not sent to us or synced to any cloud.
 
@@ -38,7 +38,7 @@ Soledger offers optional Premium upgrades: an auto-renewing monthly subscription
 
 ### 3.3 Advertising
 
-The free version of the App is supported by ads served through Google AdMob. AdMob may also fill an ad slot through these mediation partners included in the App (eight in the Google Play version, seven in the Galaxy Store version, five on iPhone):
+The free version of the App is supported by ads served through Google AdMob. The App may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the App before you watch. AdMob may also fill an ad slot through these mediation partners included in the App (eight in the Google Play version, seven in the Galaxy Store version, five on iPhone):
 
 - Meta Audience Network (Meta Platforms; Android and iOS) — [privacy policy](https://www.facebook.com/privacy/policy/)
 

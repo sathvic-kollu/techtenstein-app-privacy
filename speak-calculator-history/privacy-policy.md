@@ -1,6 +1,6 @@
 # Privacy Policy — Speak Calculator & History
 
-Effective date: September 27, 2026  
+Effective date: December 30, 2026  
 Publisher: Techtenstein Services Private Limited  
 Android package: com.speakcalculator.history  
 Contact: [contact@techtenstein.com](mailto:contact@techtenstein.com)
@@ -13,7 +13,7 @@ The app does not require a Techtenstein account. Permissions can be declined; fe
 
 ## Advertising and consent
 
-The app contains banner, native, interstitial and app-open advertising. Google Mobile Ads and Google's User Messaging Platform handle advertising and regional consent. Advertising services can collect and share IP addresses, approximate location inferred from IP, device and advertising identifiers, app/ad interactions and diagnostics for advertising, measurement and fraud prevention. See [Google's privacy policy](https://policies.google.com/privacy) and [partner-services information](https://policies.google.com/technologies/partner-sites). Consent availability and ad personalization depend on your region and choices. Where required, use the app's Privacy choices control to review consent; Android also provides advertising-ID controls.
+The app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. Google Mobile Ads and Google's User Messaging Platform handle advertising and regional consent. Advertising services can collect and share IP addresses, approximate location inferred from IP, device and advertising identifiers, app/ad interactions and diagnostics for advertising, measurement and fraud prevention. See [Google's privacy policy](https://policies.google.com/privacy) and [partner-services information](https://policies.google.com/technologies/partner-sites). Consent availability and ad personalization depend on your region and choices. Where required, use the app's Privacy choices control to review consent; Android also provides advertising-ID controls.
 
 The Android build also includes the Unity Ads mediation adapter. If Unity serves an ad through configured mediation, Unity handles advertising and device information under its [privacy information](https://unity.com/legal/game-player-and-app-user-privacy-faq).
 
