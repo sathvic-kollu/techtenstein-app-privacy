@@ -1,6 +1,6 @@
 # Privacy Policy — Fake Call & Screen Privacy
 
-Effective date: December 29, 2026  
+Effective date: December 30, 2026  
 App: Fake Call & Screen Privacy  
 Name on your device: Fake Call and Screen Hider  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -33,7 +33,7 @@ The app keeps these in its private storage on your device: the contact you picke
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, interstitial, app-open, rewarded and rewarded interstitial ads) through Google AdMob. AdMob may also fill ads through these partners included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads through Google AdMob. AdMob may also fill ads through these partners included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
@@ -48,7 +48,7 @@ Google and these ad partners receive your device's advertising ID, your IP addre
 
 The app does not have location permission, so ad partners cannot read your device's location through the app. The app does not give ad partners your contacts or fake call details.
 
-A rewarded ad starts only if you choose to watch it for two hours without other ads. After you pick an app in Select an App, the app may offer a rewarded interstitial ad for the same reward, at most once every six hours; a message states the reward first and you can choose "No thanks" to skip it.
+A rewarded ad starts only if you choose to watch it for a reward described in the app before you watch. After you pick an app in Select an App, the app may offer a rewarded interstitial ad; a message states the reward first and you can choose "No thanks" to skip it.
 
 Google's User Messaging Platform (UMP) asks for your consent where the law requires it (for example in the EEA, the UK and Switzerland). The app requests ads only when UMP says that your choices allow it. On each launch this happens only after the consent check has ended. Your answers reach the ad partners through the consent signals that the form stores and AdMob passes on. UMP also records US state privacy choices. When such a choice is stored, the app passes it to Pangle, Unity Ads, Liftoff Monetize and Meta Audience Network (as Limited Data Use). Where it applies to you, you can review or change your choices at any time with Privacy options in the main menu. You can also reset or delete your advertising ID in Android Settings. Buying Remove Ads stops ads.
 

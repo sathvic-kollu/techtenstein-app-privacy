@@ -1,6 +1,6 @@
 # Privacy Policy — Vibration Timer &amp; Patterns
 
-Effective date: 27 December 2026  
+Effective date: 30 December 2026  
 Publisher: Techtenstein Services Private Limited  
 Android package: com.vibration.sessiontimer  
 Contact: [contact@techtenstein.com](mailto:contact@techtenstein.com)
@@ -16,7 +16,7 @@ Vibration Timer &amp; Patterns runs timed vibration patterns on your device. It 
 | Your Remove Ads purchase, if you make one | Processes the payment and remembers that ads are removed on your device | Handled by Google Play Billing (Google Play version) or Samsung In-App Purchase (Galaxy Store version). The store processes payment and card details; the app receives the purchase status it needs to remove ads and does not send purchase details to a Techtenstein server |
 | A support email you choose to send | Responds to your support request | The message and your email address are handled through Techtenstein's support mailbox; the app has no in-app email collection form |
 
-The app does not upload your vibration settings or session content to a Techtenstein server. The app may offer an optional one-time Remove Ads purchase. Payment is handled entirely by Google Play or Samsung Galaxy Store; the app never sees or stores card details, and Techtenstein does not run a purchase or receipt server. Ads are not requested during an active vibration session.
+The app does not upload your vibration settings or session content to a Techtenstein server. The app may offer an optional one-time Remove Ads purchase. Payment is handled entirely by Google Play or Samsung Galaxy Store; the app never sees or stores card details, and Techtenstein does not run a purchase or receipt server. The app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. Ads are not requested during an active vibration session.
 
 The advertising providers' practices are described in [Google's Privacy Policy](https://policies.google.com/privacy), [Google's partner-sites notice](https://policies.google.com/technologies/partner-sites), and [Unity's game-player privacy information](https://unity.com/legal/game-player-and-app-user-privacy-faq). Techtenstein does not sell your app settings or support messages.
 

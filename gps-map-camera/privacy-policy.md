@@ -1,6 +1,6 @@
 # Privacy Policy — GPS Map Camera: Timestamp
 
-Effective date: December 29, 2026  
+Effective date: December 30, 2026  
 App: GPS Map Camera: Timestamp  
 Name on your device: GPS Map Camera TimeStamp  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -36,7 +36,7 @@ Techtenstein does not store your location on any server. The app's settings, you
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, native, interstitial, app-open and rewarded ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads through Google AdMob. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. AdMob may also fill ads through these mediation partners included in the app:
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)

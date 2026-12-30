@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 29 December 2026  
-**Last updated:** 29 December 2026
+**Effective date:** 30 December 2026  
+**Last updated:** 30 December 2026
 
 This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **DocScan**, handles information when you use the mobile application DocScan (package com.pdfscanner.documents, the "App"), on Google Play and Samsung Galaxy Store. The Google Play version of the App is also the version distributed through other Android app stores (such as those of vivo, OPPO and Xiaomi).
 
@@ -145,17 +145,19 @@ Each service below processes data under its own privacy policy.
 
 ## 7. Advertising and Your Consent
 
-The free version of the App is supported by advertising:
+The free version of the App is supported by advertising. The App may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads.
 
 - A banner ad at the bottom of the main screen, the crop screen and the edit (filter) screen.
 
 - One native ad, marked as an ad, in the scanned-pages collection sheet.
 
-- An interstitial (full-screen) ad may appear when you return to the main screen after completing a scan: at most after every fourth completed scan, and not within one minute after another full-screen ad closed.
+- An interstitial (full-screen) ad may appear when you return to the main screen after completing a scan.
 
-- An app-open (full-screen) ad may appear when you come back to the App's main screen: never when the App starts fresh, never during your first session after installing, only after at least 30 seconds away, at most once in 30 minutes, not when you come back from another app you opened from DocScan (for example sharing, the gallery, email or the store), and not within one minute after another full-screen ad closed.
+- An app-open (full-screen) ad may appear when you come back to the App's main screen: never when the App starts fresh, and not when you come back from another app you opened from DocScan (for example sharing, the gallery, email or the store).
 
-- An optional rewarded ad in Settings: only if you tap **No ads for 24 hours** and watch a short video, all ads are turned off for 24 hours. It is never shown automatically.
+- An optional rewarded ad in Settings: only if you tap the offer, you can watch a short video for a reward described in the App before you watch. It is never shown automatically.
+
+- A rewarded interstitial (full-screen) ad may be offered: the reward is described in the App first, and you can skip the ad.
 
 No full-screen ad is shown while an update check is pending or the "Update required" screen is open.
 
@@ -171,7 +173,7 @@ BIGO Ads and, in the Google Play version, VK Ads / myTarget receive your US stat
 
 Yandex Mobile Ads receives a single yes/no consent flag at the same times. It is "yes" only when the consent check allows ads, you have not opted out under US state privacy laws, and either the GDPR does not apply to you or you consented to storing information on your device, building an ads profile and personalised ads (TCF purposes 1, 3 and 4). In every other case it is "no". The App also tells Yandex that you are not to be treated as a child user, because the App is not directed at children.
 
-If Remove Ads is active, or while earned ad-free time lasts, the App makes no advertising requests and shows no ads. The consent check still runs when the App opens, and Google's advertising software may still start, but no ad is requested. If you buy or restore Remove Ads while the App is open, loaded ads are removed.
+If Remove Ads is active, the App makes no advertising requests and shows no ads. The consent check still runs when the App opens, and Google's advertising software may still start, but no ad is requested. If you buy or restore Remove Ads while the App is open, loaded ads are removed. While a reward you earned lasts, some or all ads may be hidden, as described in the App.
 
 ## 8. Permissions the App Requests
 

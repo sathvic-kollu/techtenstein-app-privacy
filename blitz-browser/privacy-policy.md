@@ -1,6 +1,6 @@
 # Privacy Policy — Blitz Browser: Fast Ad Blocker
 
-Effective date: December 26, 2026  
+Effective date: December 30, 2026  
 App: Blitz Browser: Fast Ad Blocker  
 Name on your device: Blitz Browser  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -25,7 +25,7 @@ Your history, bookmarks, start-page shortcuts, downloads and settings are stored
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, interstitial, app-open and rewarded ads, shown on the app's own screens) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads on the app's own screens through Google AdMob. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. AdMob may also fill ads through these mediation partners included in the app:
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)

@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 29 December 2026  
-**Last updated:** 29 December 2026
+**Effective date:** 30 December 2026  
+**Last updated:** 30 December 2026
 
 This Privacy Policy describes how **TECHTENSTEIN** (Techtenstein), the brand of **TechTenStein Services Private Limited** ("we", "us", "our"), the developer, publisher and data controller of **Control Center: Quick Panel**, handles information when you use the mobile application Control Center: Quick Panel (package app.controlcenter.quicksettings.ios, the "App"). On your device the App's name is shown as "Control Center".
 
@@ -147,17 +147,19 @@ Each service below processes data under its own privacy policy.
 
 ## 7. Advertising and Your Consent
 
-The free version of the App is supported by advertising, shown only on the App's own screens and never in the floating panel or over other apps:
+The free version of the App is supported by advertising, shown only on the App's own screens and never in the floating panel or over other apps. The App may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads.
 
 - One native ad, marked as an ad, on the App's main settings screen and on the Gestures screen.
 
 - A banner ad at the bottom of the Custom controls, Music app and Recording settings screens.
 
-- An app-open (full-screen) ad may appear when you come back to the App after at least one minute away: at most once in 30 minutes, never while a recording is running, and never on the Remove Ads or permission screens.
+- An app-open (full-screen) ad may appear when you come back to the App: never while a recording is running, and never on the Remove Ads or permission screens.
 
-- An interstitial (full-screen) ad may appear when you return to the main screen after finishing a settings change: never in the first minute of a session, only after at least 3 completed changes, at least 2 minutes apart, and at most 2 times per session.
+- An interstitial (full-screen) ad may appear when you return to the main screen after finishing a settings change.
 
-- An optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for 2 ad-free hours. It is never shown automatically.
+- An optional rewarded ad on the Remove Ads screen: only if you tap the offer, you can watch a short ad for a reward described in the App before you watch. It is never shown automatically.
+
+- A rewarded interstitial (full-screen) ad may be offered: the reward is described in the App first, and you can skip the ad.
 
 Older versions show fewer kinds of ads.
 

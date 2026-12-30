@@ -1,6 +1,6 @@
 # Privacy Policy — Pencil Sketch: Photo Art Maker
 
-Effective date: December 29, 2026  
+Effective date: December 30, 2026  
 App: Pencil Sketch: Photo Art Maker  
 Name on your device: Pencil Sketch Photo Effects  
 Developer: TECHTENSTEIN (Techtenstein Services Private Limited)  
@@ -31,7 +31,7 @@ Your settings, your progress (such as streaks and how many pictures you saved or
 
 ## Advertising and consent
 
-The free version of the app shows ads (banner, interstitial, app-open and optional rewarded ads) through Google AdMob. AdMob may also fill ads through these mediation partners included in the app:
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads through Google AdMob. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. AdMob may also fill ads through these mediation partners included in the app:
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)

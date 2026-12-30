@@ -1,6 +1,6 @@
 # Privacy Policy for WiFi File Share: FTP Server
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 This policy applies to the Android app "WiFi File Share: FTP Server" (also listed as "WiFi File Share: FTP Transfer" and "WiFi File Share & FTP Client"; name on your device: Swift FTP; package com.swiftftp.wififtpserver; "the app"), on Google Play and Samsung Galaxy Store. It is developed by TechTenStein Services Private Limited ("Techtenstein"). It explains what information the app uses, why, and who receives it.
 
@@ -29,7 +29,7 @@ Versions before 1.0.9 asked for location permission to show the name of your Wi-
 
 ## 4. Advertising and consent
 
-The free version of the app shows ads (banner, native, interstitial and app-open ads) through Google AdMob. AdMob may also fill ads through these mediation partners, whose software is included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
+The free version of the app may show banner, native, interstitial, app-open, rewarded and rewarded interstitial ads through Google AdMob. Rewarded ads are optional, and you can skip rewarded interstitial ads; any reward is described in the app before you watch. AdMob may also fill ads through these mediation partners, whose software is included in the app (eight in the Google Play version, seven in the Samsung Galaxy Store version):
 
 - Meta Audience Network (Meta Platforms) — [privacy policy](https://www.facebook.com/privacy/policy/)
 - InMobi — [privacy policy](https://www.inmobi.com/privacy-policy)
